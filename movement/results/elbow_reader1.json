@@ -1,0 +1,316 @@
+{
+ "crops": {
+  "1": {
+   "code": "C",
+   "sure": 0.7,
+   "what": "matte dark collar, no opening seen"
+  },
+  "2": {
+   "code": "C",
+   "sure": 0.5,
+   "what": "blurred dark band; one small bright spot on its left edge"
+  },
+  "3": {
+   "code": "O",
+   "sure": 0.85,
+   "what": "triangular gap on the outer side under the upper-arm shell; cluster of about 4-6 small bright grey-white pieces, some like short upright strips, against black"
+  },
+  "4": {
+   "code": "O",
+   "sure": 0.8,
+   "what": "about 3-5 short bright slanted streaks close together on black, hard glints, next to the shell edge"
+  },
+  "5": {
+   "code": "C",
+   "sure": 0.8,
+   "what": "smooth glossy rounded cover with one broad bluish highlight; thin dark line at the shell edge"
+  },
+  "6": {
+   "code": "O",
+   "sure": 0.75,
+   "what": "narrow triangular gap on the outer side; about 2-4 thin upright bright streaks on black"
+  },
+  "7": {
+   "code": "C",
+   "sure": 0.45,
+   "what": "dark collar, mostly hidden and blurred"
+  },
+  "8": {
+   "code": "G",
+   "sure": 0.45,
+   "what": "dark V-shaped hollow under the shell edge, smooth, no separate parts; bright blob at the outer rim and one bright dot at the inner end"
+  },
+  "9": {
+   "code": "O",
+   "sure": 0.8,
+   "what": "cluster of about 3-5 small bright slanted streaks on black, hard glints"
+  },
+  "10": {
+   "code": "U",
+   "sure": 0.85,
+   "what": "not an elbow, or it is hidden"
+  },
+  "11": {
+   "code": "C",
+   "sure": 0.6,
+   "what": "dark band, no opening seen"
+  },
+  "12": {
+   "code": "C",
+   "sure": 0.55,
+   "what": "dark, no detail"
+  },
+  "13": {
+   "code": "U",
+   "sure": 0.6,
+   "what": "too dark; one small pale glint"
+  },
+  "14": {
+   "code": "C",
+   "sure": 0.6,
+   "what": "dark collar; one tiny glint at the lower edge"
+  },
+  "15": {
+   "code": "U",
+   "sure": 0.5,
+   "what": "in deep shade, outline only"
+  },
+  "16": {
+   "code": "C",
+   "sure": 0.6,
+   "what": "flat dark cover"
+  },
+  "17": {
+   "code": "C",
+   "sure": 0.5,
+   "what": "flat grey, hazy"
+  },
+  "18": {
+   "code": "C",
+   "sure": 0.55,
+   "what": "flat dark cover, blurred"
+  },
+  "19": {
+   "code": "C",
+   "sure": 0.55,
+   "what": "glossy dark rounded cover with soft highlights; bright curved line along the lower rim"
+  },
+  "20": {
+   "code": "C",
+   "sure": 0.4,
+   "what": "large dark cover with two small glints near the shell edge; no edge of an opening can be made out, but one in shade is possible"
+  },
+  "21": {
+   "code": "O",
+   "sure": 0.65,
+   "what": "small triangular gap on the outer side; 2-3 small pale pieces on black"
+  },
+  "22": {
+   "code": "C",
+   "sure": 0.95,
+   "what": "smooth glossy dome over the point of the elbow, one broad highlight; bright thin line at its lower rim"
+  },
+  "23": {
+   "code": "U",
+   "sure": 0.6,
+   "what": "dark and blurred"
+  },
+  "24": {
+   "code": "O",
+   "sure": 0.6,
+   "what": "2-3 dull grey upright strips in a dark recess, softer than in 28; could be rods or folds"
+  },
+  "25": {
+   "code": "C",
+   "sure": 0.45,
+   "what": "dark collar, partly hidden, blurred"
+  },
+  "26": {
+   "code": "C",
+   "sure": 0.7,
+   "what": "flat dark cover; white patch at the upper outer rim"
+  },
+  "27": {
+   "code": "C",
+   "sure": 0.7,
+   "what": "glossy dark rounded cover; bright curved line along its outer rim"
+  },
+  "28": {
+   "code": "O",
+   "sure": 0.97,
+   "what": "clear rounded opening inside a dark cup; about 4-6 separate shiny grey-white pieces, elongated and angular, at different slants, with sharp black gaps between them"
+  },
+  "29": {
+   "code": "C",
+   "sure": 0.5,
+   "what": "very dark, no detail"
+  },
+  "30": {
+   "code": "C",
+   "sure": 0.55,
+   "what": "flat hazy dark cover"
+  },
+  "31": {
+   "code": "O",
+   "sure": 0.4,
+   "what": "2-3 faint grey slanted streaks in a dark area near the shell edge; no clear opening edge"
+  },
+  "32": {
+   "code": "G",
+   "sure": 0.4,
+   "what": "dark hollow-looking area with one soft curved highlight; could also be a dented closed cover"
+  },
+  "33": {
+   "code": "O",
+   "sure": 0.75,
+   "what": "narrow triangular gap on the outer side; about 3-4 small bright specks on black"
+  },
+  "34": {
+   "code": "C",
+   "sure": 0.75,
+   "what": "smooth dark rounded cover"
+  },
+  "35": {
+   "code": "U",
+   "sure": 0.9,
+   "what": "not an elbow"
+  },
+  "36": {
+   "code": "C",
+   "sure": 0.6,
+   "what": "dark band, no opening seen"
+  },
+  "37": {
+   "code": "O",
+   "sure": 0.6,
+   "what": "small triangular gap on the outer side; 1-3 small bright pieces on black"
+  },
+  "38": {
+   "code": "C",
+   "sure": 0.75,
+   "what": "smooth dark brownish band"
+  },
+  "39": {
+   "code": "C",
+   "sure": 0.7,
+   "what": "matte dark band"
+  },
+  "40": {
+   "code": "O",
+   "sure": 0.92,
+   "what": "oval opening inside a dark cup; about 2-4 bright elongated upright streaks on black, hard glints"
+  },
+  "41": {
+   "code": "C",
+   "sure": 0.55,
+   "what": "dark cover, hazy; small pale glint at the outer rim"
+  },
+  "42": {
+   "code": "C",
+   "sure": 0.5,
+   "what": "flat dark, hazy"
+  },
+  "43": {
+   "code": "C",
+   "sure": 0.65,
+   "what": "dark band, no opening seen"
+  },
+  "44": {
+   "code": "O",
+   "sure": 0.9,
+   "what": "teardrop opening beside a glossy dark dome; about 3-5 bright angular slivers at different slants on black"
+  },
+  "45": {
+   "code": "C",
+   "sure": 0.65,
+   "what": "smooth dark cover"
+  },
+  "46": {
+   "code": "C",
+   "sure": 0.45,
+   "what": "in shade; faint uneven tone, nothing separate"
+  },
+  "47": {
+   "code": "G",
+   "sure": 0.45,
+   "what": "dark hollow beside the shell edge with a soft curved highlight along its lower rim; no separate parts"
+  },
+  "48": {
+   "code": "O",
+   "sure": 0.45,
+   "what": "one blunt pure-white bar and 1-2 narrower white bars near the outer rim, on black, smeared; could be reflections on a glossy closed cover"
+  }
+ },
+ "c": "Clear rounded opening between the lower edge of the upper-arm shell and a dark cup that wraps around the point of the elbow. It is on the side facing the camera, towards the outer side of the bend; the point itself is covered by the cup. About 65-75 % of the arm's width there, roughly 5-6 % of body height wide and 2-3 % high; narrower in the last moment. Inside, on black: two elongated bright grey-white pieces, slanted and roughly parallel, plus a row of small bright dots along the cup rim. The pattern holds over the first three moments while it turns. Then it changes: an upright streak and a blob (2562), a broad leaf- or plate-like piece and a fainter one (2564), thin slivers (2566). Only partly shape-keeping: rigid shiny parts seen from a changing angle and flexible shiny material would both fit.",
+ "d": "Opening on the outer side of the bend, between the upper-arm shell edge and the rim of the dark cup, which stands off as a thin curved lip. About 35-45 % of the arm's width where visible, nearly closed or blurred in the last two moments. Inside: a slanted string of 3-4 bright rounded lumps (2461), one pale bent strip (2463), pale upright strips (2465), small bright bits with 3-4 thin upright strips (2467), nothing separable (2469), one or two thin bright lines (2471). The shapes do not stay the same and no piece can be followed; motion blur and the changing angle could cause that.",
+ "e": "Small opening on the outer side of the bend behind a thin bright curved lip of the dark cup. About 25-35 % of the arm's width at most (309, 311), smaller as the arm straightens, a thin line at 315 and not visible at 317. Inside: a pale lumpy strip (309), a few small bright specks on black (311), one pale speck (313). The shapes do not stay the same and no piece can be followed. Too small and blurred to say what they are.",
+ "explanations": [
+  {
+   "what": "Working parts of a mechanical joint: metal or polished links, rod ends, brackets, bolts",
+   "p": 0.46,
+   "for": "Several separate bright pieces with hard glints and black gaps between them (28, 40, 44; c 2556-2564). The interior looks recessed and hollow. The same kind of thing shows in several crops, always at the same place on the arm.",
+   "against": "No part can be named: no gear, bearing, bolt head or rod end is resolved. The bright shapes change a lot between moments. The pieces are only some pixels wide before enlargement."
+  },
+  {
+   "what": "Bundle of cables, hoses or braided sleeve with connectors crossing the joint",
+   "p": 0.15,
+   "for": "The elongated, roughly parallel streaks (c 2556-2560, d 2465-2467) and changing shapes suit flexible glossy lines; cables have to cross a powered joint.",
+   "against": "No cable can be followed from one edge to the other. Some pieces look broad and plate-like (c 2564)."
+  },
+  {
+   "what": "Person's elbow in a shiny dark sleeve or bodysuit, with folds catching the light",
+   "p": 0.09,
+   "for": "Folds of glossy cloth give bright slanted streaks that change shape with the bend, as seen here. 24 and 31 look soft enough for this.",
+   "against": "In 28, 40 and c the black gaps are sharp and deep and the cup looks hollow where the point of a bent elbow should fill it. No stretched cloth surface or rounded elbow is seen."
+  },
+  {
+   "what": "Flexible rubber or plastic boot or bellows inside the joint of a machine",
+   "p": 0.08,
+   "for": "Ribs of a glossy boot would give repeated short streaks (3, 6, 24) that shift with the bend.",
+   "against": "The streaks are not evenly spaced and do not run around the arm like ribs."
+  },
+  {
+   "what": "Moulded ribs, clips or screw posts on the inside of the dark cup or shell, otherwise empty",
+   "p": 0.07,
+   "for": "The row of small bright dots along the cup rim in c 2556-2564 looks fixed to the rim.",
+   "against": "The larger streaks sit deeper in and shift relative to the rim."
+  },
+  {
+   "what": "Decorative imitation machinery in a costume or prop",
+   "p": 0.05,
+   "for": "At this sharpness, chrome-coloured dressing would look the same as real parts.",
+   "against": "It is mostly covered by the cup and shows only at some angles, an odd place for decoration. It would also need room beside an arm."
+  },
+  {
+   "what": "Computer-generated or composited arm, with modelled parts inside",
+   "p": 0.03,
+   "for": "Nothing in small crops can exclude it.",
+   "against": "Motion blur, light and background look consistent with the arm in the crops."
+  },
+  {
+   "what": "Video compression or sharpening turning a plain dark interior into streaks",
+   "p": 0.03,
+   "for": "All crops are soft and blocky, and detail changes from moment to moment (d, e).",
+   "against": "28, 40, 44 and c show strong bright pieces at the same place at several moments; compression does not make highlights from nothing."
+  },
+  {
+   "what": "Hinge, strap or buckle of a brace or costume frame on a person's arm",
+   "p": 0.02,
+   "for": "Would give a few shiny hard pieces beside an elbow.",
+   "against": "No strap or flat side bar is seen; the pieces sit in a hollow, not on an arm."
+  },
+  {
+   "what": "Background light seen through a gap in the joint",
+   "p": 0.01,
+   "for": "Some pieces are as bright as the background highlights.",
+   "against": "In c the background behind the arm is dark, yet the pieces are bright."
+  },
+  {
+   "what": "Something else: bare skin, tape, foil, water, debris",
+   "p": 0.01,
+   "for": "Cannot be excluded at this sharpness.",
+   "against": "No skin colour is seen, and it recurs on separate occasions."
+  }
+ ],
+ "missing": "A sharp, still close-up of the opening. Not visible: any identifiable part (bolt head, bearing, gear, rod end, connector, seam, weave, zip, skin); a piece that can be followed from end to end through the bend; a pivot axis; whether the cup is empty at the point of the elbow or filled by something round; how deep the opening is. One view straight through the joint, or one piece tracked rigidly through a full bend, would settle most of it. Crops 3, 28 and 33 look like the same moments as in d, c and e, so they are not separate evidence."
+}

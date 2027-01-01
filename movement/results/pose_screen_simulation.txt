@@ -1,0 +1,13 @@
+normal human poses, single frames flagged %: knee (per leg) 0.26, trunk 0.73, head 4.25
+knee 15 deg backwards: caught 39% of all views, 60% when the foot is side-on
+knee 25 deg backwards: caught 60% of all views, 86% when the foot is side-on
+knee 35 deg backwards: caught 69% of all views, 96% when the foot is side-on
+knee 45 deg backwards: caught 73% of all views, 98% when the foot is side-on
+knee 60 deg backwards: caught 76% of all views, 99% when the foot is side-on
+chest turned 100 from pelvis: caught 29%
+chest turned 120 from pelvis: caught 42%
+chest turned 150 from pelvis: caught 55%
+chest turned 180 from pelvis: caught 63%
+head turned 120 from chest: caught 45%
+head turned 150 from chest: caught 59%
+head turned 180 from chest: caught 71%

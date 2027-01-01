@@ -1,0 +1,90 @@
+{
+ "f vs fastest joint, all": {
+  "n": 853,
+  "rho": 0.167712681294269,
+  "p_two_sided": 0.06346826586706647,
+  "null_sd": 0.09226641922409948
+ },
+ "f vs mean joint, all": {
+  "n": 853,
+  "rho": 0.12328269139767235,
+  "p_two_sided": 0.22488755622188905,
+  "null_sd": 0.0983737171792729
+ },
+ "f vs fastest joint, D": {
+  "n": 404,
+  "rho": 0.06683215320600903,
+  "p_two_sided": 0.6606696651674163,
+  "null_sd": 0.1515166296418539
+ },
+ "f vs mean joint, D": {
+  "n": 404,
+  "rho": -0.01010845189732019,
+  "p_two_sided": 0.9545227386306847,
+  "null_sd": 0.15601836787701315
+ },
+ "f vs fastest joint, V": {
+  "n": 449,
+  "rho": 0.25379901231443264,
+  "p_two_sided": 0.01899050474762619,
+  "null_sd": 0.11420095952321507
+ },
+ "f vs mean joint, V": {
+  "n": 449,
+  "rho": 0.23898019203502519,
+  "p_two_sided": 0.03648175912043978,
+  "null_sd": 0.11912085835550533
+ },
+ "f vs fastest joint | camera motion, distance, slow drift": {
+  "n": 853,
+  "rho": 0.1338892465334517,
+  "p_two_sided": 0.10694652673663169,
+  "null_sd": 0.0832337162327765
+ },
+ "f vs camera pan speed": {
+  "n": 853,
+  "rho": 0.06445961880421094,
+  "p_two_sided": 0.5862068965517241,
+  "null_sd": 0.11341975661306071
+ },
+ "f vs approach rate (zoom)": {
+  "n": 853,
+  "rho": 0.11462571539017051,
+  "p_two_sided": 0.4077961019490255,
+  "null_sd": 0.1443640131812582
+ },
+ "f vs player height": {
+  "n": 853,
+  "rho": 0.2662752058113245,
+  "p_two_sided": 0.062468765617191405,
+  "null_sd": 0.13339337806296128
+ },
+ "fast fluctuations (<2 s), fastest joint": {
+  "rho": 0.12355293776937631,
+  "p_two_sided": 0.09145427286356822
+ },
+ "fast fluctuations (<2 s), mean joint": {
+  "rho": 0.1870894431755401,
+  "p_two_sided": 0.015992003998001
+ },
+ "tone power": {
+  "n": 1549,
+  "sd_db": 5.882760117574067,
+  "slope_db_per_halving_distance": 4.662870594172386,
+  "ci95": [
+   0.6626588207142121,
+   8.608901632698572
+  ],
+  "expected_if_on_player": 6.0,
+  "expected_if_on_rig": "0 with small sd",
+  "expected_if_fixed_elsewhere": "no fixed relation"
+ },
+ "impact level": {
+  "n": 320,
+  "slope_db_per_halving_distance": 5.90301562494463,
+  "ci95": [
+   3.1181149201588303,
+   8.373367165011885
+  ]
+ }
+}

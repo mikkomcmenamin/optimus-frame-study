@@ -1,0 +1,420 @@
+id,t_s,frame,set,acoustic_class,peak_dbfs,snr_db,centroid_hz,bandwidth_hz,rolloff85_hz,flatness,attack_ms,t20_ms,decay_db_per_s,ild_db,itd_us,heard_side,detected_foot_contact,player_gap_in_heights,players_overlap,fastest_joint,fastest_joint_rad_s,nearest_player_height_px,eye_note,in_fade_or_end_card
+E001,0.257,6,D,"mid impact, short decay",-34.9,9.77,1270,821,1512,8.84e-09,3.29,4.8,1435.0,-3.6,76,right,,,,P2_knee_L,5.3,254,,False
+E002,0.949,22,D,"mid impact, short decay",-30.8,12.56,1498,797,1828,6.53e-07,1.23,5.8,1515.0,-5.2,55,right,,,,P2_ankle_R,2.7,239,,False
+E003,1.228,29,D,weak transient,-40.1,7.88,1571,1534,2309,3.59e-05,6.73,5.2,592.0,0.2,0,centre,P2 R +20 ms,,,P1_ankle_R,3.2,250,,False
+E004,1.344,32,D,"mid impact, short decay",-32.6,14.36,1400,735,1699,5.34e-08,3.04,12.1,945.0,-5.3,0,right,P2 L +10 ms,,,P1_ankle_R,3.5,254,,False
+E005,1.792,43,D,"mid impact, short decay",-35.1,9.06,1310,820,1723,2.27e-08,5.96,1.7,3314.0,-1.1,0,centre,P2 R -41 ms,,,P2_knee_R,3.7,256,,False
+E006,2.108,50,D,"mid impact, short decay",-37.3,8.85,1408,1532,3211,4.31e-06,2.15,9.0,330.0,-1.9,0,centre,,,,P1_knee_R,2.9,270,,False
+E007,2.226,53,D,"dull impact, short decay",-30.8,10.73,1045,676,1641,5.96e-07,2.75,9.3,696.0,-4.2,0,right,,,,P1_knee_R,4.0,273,,False
+E008,2.467,59,D,"mid impact, short decay",-35.9,10.38,1316,777,1770,6.26e-07,4.71,8.5,497.0,-0.7,-102,centre,,,,P2_ankle_R,3.5,262,,False
+E009,2.783,66,D,weak transient,-36.7,5.97,2156,1542,3059,1.02e-06,3.35,1.3,1743.0,1.5,-47,centre,P1 L -50 ms,,,P1_knee_L,4.5,263,,False
+E010,3.341,80,D,"mid impact, short decay",-28.8,14.39,1857,889,2941,4.09e-07,2.81,5.5,1798.0,2.0,0,centre,P2 R +49 ms; P1 L -34 ms,,,P2_knee_L,2.2,274,,False
+E011,3.462,83,D,"mid impact, short decay",-23.3,16.75,1455,890,2191,0.000183,2.48,13.8,835.0,-6.8,0,right,P1 L +87 ms,,,P2_hip_L,2.3,273,,False
+E012,4.162,99,D,weak transient,-39.2,5.17,1436,1223,2566,1.15e-06,2.46,3.0,252.0,0.1,26,centre,P1 R -4 ms,2.042,False,P1_knee_R,2.8,288,,False
+E013,4.736,113,D,"mid impact, longer decay",-30.6,12.84,1487,961,2285,2.24e-08,-12.02,28.8,181.0,1.5,0,centre,P1 R -14 ms; P2 R -14 ms,1.222,False,P2_knee_R,3.1,267,,False
+E014,5.17,124,D,"mid impact, short decay",-32.6,8.07,2404,1780,3715,0.000388,0.0,4.3,1056.0,0.7,0,centre,P1 L +86 ms; P2 L +86 ms,1.032,False,P2_knee_R,4.0,265,,False
+E015,5.927,142,D,"mid impact, short decay",-28.4,13.19,1627,1216,2977,3.1e-05,7.15,5.6,1546.0,1.2,0,centre,P1 L +10 ms,1.09,False,P1_ankle_R,4.9,235,,False
+E016,6.747,161,D,weak transient,-32.0,7.63,1188,777,1922,1.07e-06,0.92,4.5,919.0,-1.0,26,centre,,1.469,False,P1_knee_L,1.8,229,,False
+E017,6.838,164,D,"mid impact, short decay",-27.3,12.97,1539,850,2250,3.53e-07,2.04,6.8,437.0,1.6,0,centre,,1.442,False,P1_ankle_L,2.8,226,,False
+E018,7.232,173,D,"mid impact, short decay",-33.1,11.97,1461,779,2121,1e-07,2.52,8.2,776.0,-0.9,26,centre,,1.389,False,P1_ankle_L,2.3,226,,False
+E019,7.46,179,D,weak transient,-38.8,7.66,1865,2167,2578,3.63e-07,1.38,1.9,2387.0,0.1,-49,centre,,,,P2_knee_R,2.9,223,,False
+E020,8.449,202,D,"mid impact, short decay",-35.3,10.28,1631,830,2414,6.88e-07,1.54,8.8,481.0,-1.4,23,centre,,0.991,False,P2_ankle_L,3.5,269,,False
+E021,9.51,228,D,"mid impact, short decay",-24.0,15.64,1634,920,2227,1.42e-05,2.08,5.3,2822.0,-3.0,0,right,,1.023,False,P2_hip_R,2.1,315,,False
+E022,10.183,244,D,"mid impact, short decay",-25.8,11.91,2173,1342,3305,0.000225,1.48,6.1,1552.0,-0.2,0,centre,P2 L -25 ms,0.374,False,P2_knee_R,4.3,344,,False
+E023,10.263,246,D,weak transient,-34.3,-0.4,1837,2245,2262,3.88e-06,,0.0,,1.1,0,centre,P2 L +55 ms,0.271,False,P2_hip_R,4.7,352,,False
+E024,10.567,253,D,weak transient,-30.3,7.24,2010,1999,3176,2.98e-06,5.4,2.6,1764.0,1.1,-73,centre,,0.027,True,P2_knee_L,1.9,371,,False
+E025,10.807,259,D,weak transient,-27.9,4.87,1903,1756,3023,2.05e-06,2.15,2.3,934.0,1.6,0,centre,,,,P1_ankle_R,2.8,372,,False
+E026,10.889,261,D,"mid impact, short decay",-26.4,9.33,1426,1830,2391,0.000136,2.6,7.0,828.0,1.4,-60,centre,P1 R -69 ms,,,P1_knee_R,5.3,417,,False
+E027,11.197,268,D,"mid impact, short decay",-24.7,14.83,1804,926,2414,3.32e-08,1.71,8.2,828.0,0.3,0,centre,,,,P1_ankle_L,13.3,444,,False
+E028,11.426,274,D,"mid impact, short decay",-31.6,10.67,1326,929,2062,3.4e-06,2.29,4.9,1447.0,1.7,-60,centre,P1 L +93 ms,0.003,True,P2_ankle_L,5.5,451,,False
+E029,11.559,277,D,"mid impact, short decay",-24.3,16.09,1584,1370,2144,0.000825,1.44,6.6,1919.0,1.4,0,centre,P1 R -24 ms,0.027,True,P1_knee_R,12.6,456,,False
+E030,12.149,291,D,weak transient,-34.6,7.13,1102,946,1559,3.02e-07,2.71,3.9,949.0,2.6,0,centre,,,,P2_knee_L,11.1,486,,False
+E031,12.222,293,D,"mid impact, short decay",-29.3,13.25,1697,1590,3246,1.47e-05,1.27,4.0,2893.0,3.8,-91,left,P2 L -70 ms,,,P2_knee_L,8.5,502,,False
+E032,12.357,296,D,weak transient,-32.8,4.94,2116,1098,2508,6.14e-08,0.38,0.6,,-3.5,0,right,P2 L +65 ms,,,P1_hip_L,10.0,529,,False
+E033,12.493,299,D,weak transient,-35.7,7.89,1149,1268,1992,6.22e-07,0.77,7.8,529.0,-2.5,73,centre,,1.854,False,P2_knee_R,14.1,439,,False
+E034,12.767,306,D,"bright impact, short decay",-33.7,11.31,2853,1701,3164,9.38e-05,2.25,3.3,2014.0,4.2,0,left,,2.326,False,P2_ankle_L,24.5,468,,False
+E035,13.095,314,D,"mid impact, short decay",-29.7,12.02,1858,1338,2695,1.76e-06,2.38,3.8,2543.0,-3.9,-3,right,,2.107,False,P2_knee_R,17.4,561,,False
+E036,13.359,320,D,"mid impact, short decay",-33.0,12.1,1901,1378,2285,6.82e-07,2.48,4.4,1905.0,-4.3,76,right,,,,P2_ankle_R,12.9,516,,False
+E037,13.728,329,D,"mid impact, short decay",-26.4,9.95,2394,2761,6094,0.00681,1.0,4.1,1452.0,4.9,0,left,,,,P1_knee_L,8.1,487,,False
+E038,13.924,334,D,"bright impact, longer decay",-26.2,13.5,2926,2639,5730,7.81e-05,0.94,19.9,129.0,-1.3,26,centre,,,,P1_ankle_L,5.7,476,,False
+E039,14.922,358,D,weak transient,-28.3,6.16,1628,804,2379,1.65e-07,2.06,4.2,617.0,-1.4,0,centre,P2 L +89 ms,,,P1_ankle_L,4.7,264,,False
+E040,15.503,372,D,"mid impact, longer decay",-21.4,15.83,1783,1061,2356,1.51e-05,4.4,15.5,922.0,-0.9,0,centre,,0.258,False,P2_knee_L,2.7,240,,False
+E041,16.471,395,D,"mid impact, longer decay",-28.2,16.07,1802,1365,2719,0.00133,3.5,20.4,554.0,-0.5,0,centre,,0.207,False,P2_knee_L,4.8,228,,False
+E042,16.686,400,D,"mid impact, longer decay",-12.0,27.8,1710,1764,3094,0.0546,3.75,51.9,270.0,-1.1,3,centre,P1 L +19 ms,0.046,False,P2_ankle_R,6.7,244,contest against the wall,False
+E043,16.812,403,D,weak transient,-31.3,-2.36,3517,3904,6984,1.91e-08,,0.0,,-0.1,29,centre,,0.014,True,P2_ankle_R,2.3,257,,False
+E044,17.02,408,D,weak transient,-27.6,5.24,2248,1460,2941,5.14e-08,1.29,0.7,,-1.3,44,centre,P1 R +20 ms; P2 L -63 ms,0.004,True,P2_ankle_R,9.5,273,,False
+E045,17.096,410,D,"dull impact, short decay",-23.0,12.23,878,686,1277,1.24e-05,2.42,10.8,383.0,0.0,0,centre,P2 L +13 ms,0.024,True,P2_ankle_R,5.7,269,,False
+E046,17.462,419,D,"mid impact, short decay",-18.4,14.71,1772,1241,2871,2.92e-07,1.4,7.4,1076.0,0.5,0,centre,P1 L +87 ms; P2 L +87 ms; P2 R +87 ms,0.02,True,P1_ankle_R,2.9,310,,False
+E047,17.651,423,D,"mid impact, longer decay",-16.6,18.06,2020,2410,3668,0.00867,1.1,20.2,637.0,-1.2,5,centre,P2 L +68 ms; P1 R -57 ms,0.027,True,P2_ankle_L,2.3,320,ball between the feet,False
+E048,17.892,429,D,"bright impact, short decay",-20.4,14.64,2617,2297,4312,0.00048,5.42,13.0,954.0,-2.7,0,centre,P1 L -25 ms; P2 R -25 ms,0.034,True,P2_ankle_R,4.5,343,,False
+E049,18.201,436,D,"mid impact, short decay",-25.4,9.94,1369,1152,1945,3.6e-05,0.5,11.1,220.0,-1.2,0,centre,P2 L -7 ms; P1 R -49 ms,0.012,True,P2_knee_R,5.8,397,,False
+E050,18.3,439,D,weak transient,-29.8,2.12,1649,1950,2918,5.68e-06,0.21,0.0,,-0.8,23,centre,P1 R +50 ms; P2 L +92 ms,0.007,True,P1_ankle_R,6.8,392,,False
+E051,18.383,441,D,"mid impact, short decay",-24.5,9.53,1452,1258,2391,7.21e-07,2.5,6.5,1103.0,-3.2,0,right,,0.004,True,P1_ankle_R,12.7,399,,False
+E052,18.525,444,D,"bright impact, short decay",-15.6,16.76,3014,2560,5133,0.00471,0.69,12.4,963.0,-1.7,5,centre,P1 L -17 ms; P1 R -17 ms,0.007,True,P1_ankle_R,10.5,420,contest,False
+E053,18.576,445,D,"bright impact, short decay",-14.4,11.77,3150,4075,7055,0.00484,0.81,5.4,1545.0,-2.3,0,centre,P1 L +34 ms; P1 R +34 ms,0.027,True,P1_ankle_L,6.5,415,contest,False
+E054,18.73,449,D,"dull impact, short decay",-22.5,9.42,778,722,949,2.37e-08,-12.81,11.1,173.0,-0.3,3,centre,P1 R -20 ms; P2 R -20 ms,0.001,True,P2_knee_L,6.2,449,,False
+E055,18.859,452,D,"dull impact, short decay",-20.3,12.69,1199,1122,2027,8.68e-07,3.71,2.1,4909.0,-0.9,31,centre,,0.032,True,P2_ankle_L,2.5,452,,False
+E056,19.02,456,D,"mid impact, short decay",-22.4,9.97,2074,1399,3270,2.6e-07,4.46,7.1,495.0,1.3,-16,centre,P2 L -63 ms,0.068,False,P1_ankle_R,5.6,457,,False
+E057,19.245,461,D,"mid impact, longer decay",-12.1,24.28,1735,1521,2977,0.0241,4.29,39.1,461.0,-2.2,0,centre,,0.015,True,P1_hip_L,2.8,458,arms in contact,False
+E058,19.657,471,D,"dull impact, short decay",-24.3,11.88,1096,729,1453,4.85e-08,1.46,9.2,544.0,-0.6,0,centre,,0.014,True,P1_knee_R,13.6,498,,False
+E059,19.909,477,D,"mid impact, short decay",-20.1,16.71,1367,663,2156,6.32e-07,4.35,13.7,790.0,0.2,-26,centre,P2 L +34 ms; P1 L +76 ms,0.022,True,P2_ankle_L,4.6,502,,False
+E060,20.057,481,D,weak transient,-28.3,6.39,1631,695,2285,1.71e-06,0.65,4.7,213.0,-2.7,0,centre,P1 R +57 ms,0.046,False,P1_knee_L,4.7,492,,False
+E061,20.192,484,D,"mid impact, longer decay",-9.6,27.64,1327,1046,2156,0.00595,5.44,34.5,470.0,-2.1,3,centre,,0.004,True,P1_knee_L,3.2,528,legs crossed,False
+E062,20.303,487,D,"mid impact, short decay",-8.6,21.2,1375,1163,1980,0.00315,1.29,14.1,1061.0,0.3,0,centre,,0.036,True,P2_knee_L,5.9,533,legs crossed,False
+E063,20.727,497,D,weak transient,-32.3,3.7,2255,1300,3504,7.94e-07,0.6,0.0,,-0.4,49,centre,,0.02,True,P1_knee_R,5.7,625,,False
+E064,21.034,504,D,weak transient,-27.7,6.61,3484,2689,6703,6.54e-05,6.25,4.0,593.0,-0.5,0,centre,,0.009,True,P1_ankle_R,20.5,620,,False
+E065,21.729,521,D,"bright impact, longer decay",-12.6,19.18,3169,2036,5027,0.00682,1.04,39.7,193.0,-3.1,0,right,,,,P1_knee_L,7.7,549,running side by side,False
+E066,21.911,525,D,"dull impact, short decay",-15.7,13.66,1103,1147,1453,3.07e-09,3.56,10.3,928.0,-2.2,23,centre,,0.02,True,P2_ankle_R,5.1,483,running side by side,False
+E067,22.277,534,D,"bright impact, short decay",-20.7,14.21,3178,2570,5367,0.00627,5.25,9.6,1011.0,-0.8,-18,centre,P2 R +27 ms,0.045,False,P1_knee_L,5.1,373,,False
+E068,22.613,542,D,"bright impact, short decay",-20.5,12.51,2518,1668,3164,0.000434,0.9,7.5,1161.0,-1.9,-3,centre,P1 R -54 ms; P2 L -54 ms,0.097,False,P1_knee_R,3.4,328,,False
+E069,22.916,549,D,weak transient,-27.6,6.46,3279,1958,4934,3.79e-09,1.1,1.2,2390.0,-1.5,0,centre,,0.096,False,P2_knee_L,4.1,311,,False
+E070,24.191,580,D,weak transient,-28.6,6.43,1491,1640,2906,0.000136,0.71,4.4,302.0,-3.0,73,centre,P2 R -17 ms,,,P1_ankle_L,8.1,304,,False
+E071,24.837,596,D,"mid impact, short decay",-24.8,14.34,1275,1166,2250,3.83e-08,8.83,10.4,565.0,-2.3,3,centre,,,,P2_knee_L,3.5,281,,False
+E072,24.919,598,D,weak transient,-28.1,5.3,1295,1075,2086,6.26e-07,2.23,1.7,1008.0,-2.4,3,centre,P2 R +2 ms,0.006,True,P2_ankle_L,1.5,273,,False
+E073,25.069,601,D,"mid impact, longer decay",-28.2,10.22,1754,1246,3023,0.00011,9.52,16.9,234.0,-4.3,0,right,P1 R -14 ms,0.017,True,P1_ankle_R,4.0,276,,False
+E074,25.554,613,D,"mid impact, short decay",-27.7,10.78,1617,855,2473,1.33e-06,0.69,7.9,870.0,-3.7,18,right,,,,P1_hip_R,3.9,282,,False
+E075,25.628,615,D,"dull impact, short decay",-25.5,10.73,854,847,1078,4.34e-06,0.9,2.9,2749.0,-0.4,26,centre,,,,P1_ankle_R,4.8,297,,False
+E076,26.493,635,D,"dull impact, short decay",-26.1,14.46,1028,919,1688,4.81e-06,1.65,6.9,1767.0,-0.7,3,centre,P1 L +35 ms; P1 R +35 ms,,,P1_hip_L,2.2,357,,False
+E077,27.069,649,D,weak transient,-35.4,4.98,1654,1778,3234,2.34e-07,-2.85,0.0,,-1.7,0,centre,P1 L -14 ms,0.01,True,P1_knee_L,3.7,373,,False
+E078,27.331,655,D,weak transient,-32.7,7.22,823,1261,656,1.1e-08,0.85,3.2,973.0,-0.5,47,centre,P2 L +81 ms,0.005,True,P2_ankle_L,3.1,380,,False
+E079,27.966,671,D,"mid impact, longer decay",-14.7,17.73,1550,1328,3047,0.0166,5.83,57.7,141.0,-0.9,3,centre,P1 R +91 ms,0.131,False,P2_knee_L,4.0,375,contest in front of goal,False
+E080,28.151,675,D,"bright impact, longer decay",-16.4,19.76,2934,2710,6188,0.0102,1.9,50.7,130.0,0.8,42,centre,P1 L -57 ms,0.014,True,P1_hip_L,2.0,395,bodies locked together; ball hidden,False
+E081,28.266,678,D,"bright impact, short decay",-20.2,10.54,2612,1743,4102,0.000292,3.1,7.9,698.0,-1.1,3,centre,P1 L +58 ms,0.034,True,P2_knee_L,3.5,410,,False
+E082,28.421,682,D,weak transient,-17.8,7.91,2041,1741,3199,0.000704,0.77,8.2,268.0,-2.5,3,centre,P2 L +4 ms,0.008,True,P1_ankle_L,1.8,464,,False
+E083,28.8,691,D,weak transient,-28.1,4.76,1265,1016,1359,5.96e-09,0.62,2.4,16.0,-2.3,0,centre,P2 R -33 ms,0.041,False,P1_ankle_R,14.8,491,,False
+E084,29.109,698,D,"mid impact, longer decay",-13.9,19.49,2301,1836,3551,0.00216,3.23,15.8,811.0,-3.7,16,right,,0.08,False,P1_ankle_L,3.9,482,bodies together; ball hidden,False
+E085,29.512,708,D,weak transient,-28.1,4.82,1750,1112,2824,3.02e-06,0.62,1.7,954.0,-3.1,0,right,,0.135,False,P2_ankle_L,4.8,508,,False
+E086,29.749,713,D,weak transient,-27.7,7.57,2649,1494,3914,2.84e-05,0.94,3.7,1349.0,-3.3,47,right,P2 L -43 ms; P1 R +82 ms,0.083,False,P2_ankle_L,6.4,442,,False
+E087,29.872,716,D,"dull impact, longer decay",-13.6,19.73,883,866,1336,1.34e-05,3.85,17.4,576.0,-1.1,49,centre,P2 L +80 ms,0.047,False,P2_ankle_L,8.0,416,ball at right player's foot,False
+E088,30.063,721,D,weak transient,-26.4,7.63,2119,1889,3551,1.31e-06,1.5,1.5,2570.0,-2.8,73,centre,P2 R +21 ms,0.04,True,P1_ankle_L,5.4,373,,False
+E089,30.137,723,D,"mid impact, short decay",-27.0,9.13,1264,1737,2144,3.79e-09,7.44,4.1,1438.0,-3.3,47,right,P1 R -30 ms; P2 R +95 ms,0.049,False,P2_knee_R,3.3,377,,False
+E090,30.52,732,D,"mid impact, longer decay",-23.1,14.86,2412,1839,3656,0.000578,8.65,29.3,157.0,-1.0,23,centre,,0.066,False,P1_knee_R,4.9,331,,False
+E091,30.942,742,D,"dull impact, short decay",-25.7,13.88,1147,839,2074,1.35e-06,3.31,7.4,735.0,-4.1,0,right,,0.284,False,P2_ankle_R,2.6,318,,False
+E092,31.216,749,D,"mid impact, short decay",-28.7,8.15,1853,1517,3270,9.36e-06,1.69,2.5,1508.0,-4.5,3,right,,0.284,False,P1_ankle_L,4.2,310,,False
+E093,32.346,776,D,weak transient,-35.2,7.63,1184,748,1898,5.42e-08,3.67,6.9,445.0,-2.0,0,centre,P1 L -29 ms,1.058,False,P2_knee_L,4.1,292,,False
+E094,32.522,780,D,weak transient,-33.2,5.97,1244,1166,1805,3.89e-06,1.0,1.2,2385.0,0.1,-3,centre,P2 L -20 ms,1.437,False,P1_hip_R,2.9,271,,False
+E095,32.991,791,D,"mid impact, longer decay",-31.9,12.59,1822,997,2777,6.73e-05,7.17,22.3,218.0,-0.5,-49,centre,P2 R -9 ms,2.404,False,P2_knee_L,4.6,242,,False
+E096,33.679,808,D,"mid impact, short decay",-33.5,13.31,1409,1355,2273,4.13e-07,7.42,10.9,657.0,-3.8,23,right,P1 R +96 ms,3.949,False,P1_knee_L,6.3,237,,False
+E097,34.381,825,D,"mid impact, short decay",-28.7,15.84,1774,1273,1594,1.52e-06,1.21,8.1,1167.0,-4.4,89,right,P1 L +6 ms; P1 R -36 ms,5.107,False,P1_knee_L,4.5,240,,False
+E098,34.895,837,D,"mid impact, longer decay",-32.0,15.61,1596,944,2203,1.12e-05,3.15,31.1,177.0,3.7,-128,left,P2 R +20 ms,5.667,False,P1_knee_L,6.5,236,,False
+E099,35.16,843,D,weak transient,-37.9,4.91,1829,2050,2016,1.19e-07,0.92,1.2,1612.0,2.5,-167,centre,,5.815,False,P1_knee_R,8.1,230,,False
+E100,35.434,850,D,"mid impact, short decay",-35.4,10.35,1271,1049,1840,2.86e-06,2.31,10.0,533.0,4.4,-73,left,P1 R +59 ms; P1 L -66 ms,5.51,False,P2_ankle_R,6.9,237,,False
+E101,35.675,856,D,"mid impact, short decay",-29.4,14.96,1516,791,1980,7.19e-07,1.58,14.4,914.0,5.7,-81,left,,,,P1_ankle_L,2.5,240,,False
+E102,36.626,879,D,"mid impact, short decay",-31.7,12.35,1600,1493,1980,1.96e-06,4.38,5.2,1151.0,-5.7,0,right,,4.757,False,P2_ankle_R,1.7,220,,False
+E103,37.333,895,D,"dull impact, short decay",-30.6,14.73,1111,820,1606,1.29e-06,3.25,13.8,778.0,3.5,-23,left,P1 L +83 ms,4.129,False,P2_ankle_L,2.1,214,,False
+E104,37.41,897,D,"mid impact, short decay",-28.4,9.43,1727,1353,2695,9.51e-08,0.48,4.6,1347.0,4.3,-21,left,,4.091,False,P1_knee_R,1.7,217,,False
+E105,37.511,900,D,"mid impact, short decay",-30.3,13.52,1627,1180,2648,9.72e-07,2.54,7.7,1388.0,4.3,0,left,,3.923,False,P1_knee_R,2.5,219,,False
+E106,37.735,905,D,"mid impact, short decay",-32.2,12.75,1613,1146,2238,8.24e-07,3.52,7.0,1395.0,3.3,0,left,P2 L +68 ms,3.809,False,P2_ankle_R,5.0,231,,False
+E107,37.868,908,D,"dull impact, short decay",-32.2,13.24,1016,886,1125,2.1e-06,1.73,11.5,606.0,4.3,0,left,,3.84,False,P1_knee_L,3.2,226,,False
+E108,39.391,945,D,"mid impact, short decay",-34.0,13.73,1485,1623,1793,1.02e-06,2.5,7.4,1194.0,4.8,3,left,P2 R +58 ms,,,P1_knee_R,1.8,258,,False
+E109,39.471,947,D,"mid impact, short decay",-35.0,8.21,1392,1607,2062,2.6e-07,0.92,4.5,679.0,5.1,-3,left,,,,P2_knee_L,4.2,258,,False
+E110,39.79,954,D,"mid impact, short decay",-33.2,14.34,1262,967,1500,1.25e-06,2.27,9.7,453.0,4.3,-26,left,,5.194,False,P1_ankle_L,3.1,258,,False
+E111,41.308,991,D,"mid impact, short decay",-38.7,9.47,1572,1354,2051,1.63e-05,2.92,14.5,88.0,2.3,0,centre,P2 L +16 ms,5.002,False,P1_hip_R,1.5,248,,False
+E112,41.465,995,D,"mid impact, short decay",-34.9,11.36,1429,1670,1688,2.38e-06,3.92,7.6,877.0,-3.7,-76,right,,4.777,False,P2_ankle_R,2.8,253,,False
+E113,42.061,1009,D,weak transient,-37.8,6.25,1810,1639,2848,5.47e-06,1.02,3.9,612.0,0.9,0,centre,,4.518,False,P2_knee_L,6.2,254,,False
+E114,42.451,1018,D,"mid impact, short decay",-29.7,13.57,1425,924,2191,5.31e-07,3.06,10.4,806.0,3.5,0,left,,4.397,False,P2_ankle_L,4.1,245,,False
+E115,42.906,1029,D,"mid impact, short decay",-33.0,10.15,1938,1473,2894,7.71e-07,1.4,2.9,2050.0,-5.2,0,right,P2 R -11 ms,4.169,False,P2_knee_R,1.3,256,,False
+E116,45.106,1082,D,"mid impact, short decay",-32.0,9.22,1565,1335,2848,1.55e-08,2.35,3.5,1817.0,2.7,0,centre,P1 L +23 ms; P2 R -61 ms,,,P1_knee_R,4.0,240,,False
+E117,45.67,1096,D,weak transient,-37.1,7.44,1137,925,2016,9.9e-07,-1.56,9.0,114.0,0.6,-36,centre,P1 L +45 ms,,,P2_hip_L,2.4,254,,False
+E118,45.805,1099,D,"bright impact, short decay",-29.6,17.04,2604,1603,3574,1.24e-06,4.5,10.2,1460.0,2.2,0,centre,,,,P2_ankle_L,2.2,260,,False
+E119,45.889,1101,D,"mid impact, short decay",-27.1,12.41,1257,807,1781,3.03e-07,4.19,4.9,1105.0,2.2,0,centre,P2 L -28 ms,,,P2_knee_L,2.4,266,,False
+E120,46.124,1106,D,"mid impact, short decay",-37.5,9.07,2097,1115,2965,5.92e-07,2.56,3.3,1810.0,-3.5,-3,right,,,,P2_knee_R,2.2,270,,False
+E121,46.685,1120,D,"mid impact, short decay",-27.8,13.74,1378,787,1664,1.6e-07,5.9,5.9,1414.0,0.4,0,centre,P1 R -65 ms,,,P2_knee_R,5.6,323,,False
+E122,47.52,1140,D,"mid impact, short decay",-29.0,8.87,2186,1592,3000,5.35e-06,12.46,7.9,532.0,-0.4,0,centre,P2 R -22 ms,,,P1_ankle_R,4.3,456,,False
+E123,47.677,1144,D,"mid impact, short decay",-28.8,10.07,1799,1060,2367,9.6e-08,4.04,4.3,1300.0,-2.1,0,centre,P1 L +52 ms,,,P1_ankle_L,3.0,465,,False
+E124,47.811,1147,D,"dull impact, longer decay",-24.1,15.26,1109,822,1570,1.83e-06,0.98,18.0,489.0,-1.7,0,centre,,,,P2_knee_R,5.1,519,,False
+E125,47.923,1150,D,weak transient,-26.7,4.92,1482,540,1770,3.5e-09,1.04,1.8,1124.0,-1.9,0,centre,P2 L +6 ms,,,P1_ankle_L,2.2,548,,False
+E126,48.361,1160,D,"mid impact, longer decay",-16.8,21.22,1208,449,1359,7.22e-09,3.31,21.1,738.0,-1.9,0,centre,,,,P2_ankle_L,8.9,571,,False
+E127,49.439,1186,D,"dull impact, short decay",-25.8,14.24,1055,671,1383,7.5e-07,3.0,7.5,697.0,-4.0,26,right,P2 R +64 ms,,,P2_ankle_R,19.2,590,,False
+E128,49.545,1189,D,"dull impact, short decay",-21.3,15.43,1114,764,1688,1.75e-07,3.85,5.8,1686.0,-1.3,23,centre,,,,P2_ankle_L,3.1,601,,False
+E129,49.638,1191,D,"mid impact, short decay",-20.7,13.89,1333,823,2168,1.25e-06,3.12,5.8,1642.0,-0.5,0,centre,P2 L +13 ms,,,P2_ankle_R,4.8,610,,False
+E130,49.835,1196,D,weak transient,-33.0,7.27,2334,1695,3480,0.000175,0.0,0.8,,-1.3,0,centre,,,,P2_ankle_R,3.2,587,,False
+E131,50.372,1208,D,"mid impact, longer decay",-20.9,12.38,2146,1378,3691,0.000851,2.75,20.0,275.0,0.9,0,centre,,,,P2_knee_R,3.5,625,,False
+E132,50.799,1219,D,"mid impact, short decay",-22.6,9.46,1267,1242,1910,1.03e-08,4.42,3.5,1882.0,-0.1,0,centre,P1 L -34 ms,,,P1_ankle_R,4.6,696,,False
+E133,51.176,1228,D,"mid impact, short decay",-21.3,18.48,1216,806,1770,0.000133,4.54,10.1,1189.0,1.3,0,centre,P2 L -32 ms,,,P2_ankle_L,2.1,578,,False
+E134,51.434,1234,D,"dull impact, longer decay",-23.1,15.57,1040,892,1781,4.83e-05,4.52,22.9,370.0,0.9,0,centre,,0.159,False,P2_ankle_R,8.5,513,,False
+E135,52.767,1266,D,"dull impact, longer decay",-29.6,9.58,779,939,914,9.04e-11,-18.48,15.3,72.0,-1.3,0,centre,,0.089,False,P2_knee_L,6.1,417,,False
+E136,52.942,1270,D,weak transient,-32.9,4.38,2684,2377,4910,6.52e-06,0.75,0.6,,0.1,-3,centre,,0.009,True,P2_knee_L,4.1,392,,False
+E137,53.025,1272,D,"mid impact, short decay",-30.5,8.91,2318,1725,3246,5.05e-06,5.33,12.1,119.0,-0.1,3,centre,,,,P2_knee_R,4.5,440,,False
+E138,53.105,1274,D,weak transient,-33.9,2.73,2209,1476,3363,1.69e-06,0.42,0.0,,-1.2,3,centre,,0.009,True,P1_ankle_R,6.1,391,,False
+E139,54.269,1302,D,"mid impact, longer decay",-20.2,17.51,1350,1120,2449,1.19e-05,6.0,34.9,247.0,-2.2,49,centre,P1 R -23 ms; P2 L -64 ms,0.021,True,P1_ankle_L,5.4,272,,False
+E140,54.373,1304,D,"mid impact, short decay",-23.3,9.87,1982,1693,3047,6.42e-06,0.71,4.1,1573.0,-2.5,47,centre,P2 L +40 ms; P1 R +81 ms,0.029,True,P1_knee_L,2.6,274,,False
+E141,54.459,1307,D,"dull impact, short decay",-21.8,10.76,1145,1393,1945,2.16e-05,0.88,6.2,734.0,-2.2,18,centre,,0.027,True,P1_ankle_L,2.5,272,,False
+E142,55.938,1342,D,"bright impact, longer decay",-17.6,16.63,2774,2185,5203,2.77e-05,-7.71,20.7,332.0,-2.5,0,centre,,0.012,True,P1_ankle_L,9.7,394,,False
+E143,56.021,1344,D,weak transient,-27.5,1.51,2062,2050,3809,2.26e-08,0.46,0.0,,-0.6,29,centre,,0.006,True,P1_knee_R,6.5,396,,False
+E144,56.243,1349,D,"mid impact, longer decay",-14.2,20.7,1680,1492,3293,0.0151,6.25,21.9,666.0,-1.6,0,centre,,0.019,True,P1_knee_R,3.4,428,running; ball ahead,False
+E145,56.764,1362,D,weak transient,-22.5,7.14,1068,1117,1793,8.49e-06,3.81,5.2,219.0,-2.3,0,centre,,0.032,True,P1_knee_R,4.5,488,,False
+E146,57.359,1376,D,weak transient,-26.1,6.82,2659,1385,3516,1.36e-05,0.67,1.4,2153.0,-1.5,0,centre,,,,P2_hip_R,2.6,556,,False
+E147,57.474,1379,D,"mid impact, longer decay",-14.7,21.68,1346,1225,2332,0.00351,11.31,35.2,315.0,-0.9,3,centre,,0.033,True,P1_knee_L,2.2,560,ball at a foot,False
+E148,57.546,1381,D,weak transient,-21.4,2.06,2167,1726,3305,0.00203,0.44,0.0,,-1.9,0,centre,,0.033,True,P2_knee_R,3.2,579,,False
+E149,57.654,1383,D,"mid impact, longer decay",-19.1,15.35,1530,1075,2379,1.85e-05,0.96,17.8,553.0,-0.6,16,centre,P1 L +29 ms,,,P1_knee_R,6.3,593,,False
+E150,58.073,1393,D,weak transient,-26.6,-0.02,1525,919,2144,6.47e-06,,0.0,,-2.1,0,centre,P2 L +31 ms,0.048,False,P1_knee_L,2.9,524,,False
+E151,58.353,1400,D,weak transient,-24.8,7.6,4860,2138,6715,2.6e-05,1.5,5.1,448.0,-1.9,3,centre,P2 R +20 ms; P1 L -64 ms,0.077,False,P1_ankle_L,10.4,516,,False
+E152,58.883,1413,D,weak transient,-29.3,4.54,1614,971,2742,3.94e-10,0.27,0.9,,-1.6,-49,centre,P1 R +8 ms,0.033,True,P1_knee_L,4.3,380,,False
+E153,59.025,1416,D,"mid impact, longer decay",-17.5,15.98,1442,1293,2449,0.000478,9.92,26.8,373.0,-0.4,23,centre,,0.035,True,P2_ankle_L,8.1,372,,False
+E154,59.126,1419,D,"mid impact, short decay",-17.6,10.3,1904,1631,3094,2.81e-06,5.08,6.9,1008.0,-1.0,47,centre,P1 L +1 ms,0.032,True,P1_knee_R,7.6,344,,False
+E155,59.218,1421,D,"mid impact, short decay",-19.6,10.26,1871,1252,2965,1.36e-05,3.12,8.8,238.0,-2.2,0,centre,P1 L +93 ms,0.02,True,P1_hip_R,4.3,319,,False
+E156,59.316,1423,D,"mid impact, longer decay",-14.7,12.46,1980,1683,3176,0.000186,2.27,27.6,192.0,-0.1,18,centre,P2 L -59 ms,0.01,True,P1_ankle_L,7.6,327,running; arms close; ball ahead,False
+E157,59.605,1430,D,"mid impact, longer decay",-20.7,10.79,1998,1696,3211,0.000192,1.27,16.7,209.0,-0.3,0,centre,P2 R -62 ms,0.067,False,P1_ankle_L,6.2,271,,False
+E158,59.733,1433,D,"mid impact, short decay",-15.1,12.15,2477,1377,3656,4.09e-06,1.06,4.6,2019.0,-2.9,26,centre,P1 L +25 ms; P2 R +66 ms,0.023,True,P1_knee_R,7.3,261,running; arms close; ball ahead,False
+E159,61.286,1470,D,weak transient,-27.2,7.28,1161,1074,1406,2.06e-07,0.58,1.5,2884.0,0.7,0,centre,,0.005,True,P2_knee_R,7.6,227,,False
+E160,62.58,1501,D,"mid impact, short decay",-31.8,8.93,1523,1743,1934,2.72e-08,-25.67,3.2,2056.0,1.4,-47,centre,P1 L +38 ms,1.12,False,P2_hip_L,3.1,246,,False
+E161,62.874,1508,D,"mid impact, short decay",-32.2,10.22,1316,916,1922,1.48e-05,2.4,7.0,662.0,2.1,0,centre,P1 R +41 ms; P2 L +82 ms,1.54,False,P2_hip_R,4.2,271,,False
+E162,63.242,1517,D,"mid impact, short decay",-30.2,11.78,1599,1047,2238,1.32e-06,-11.83,6.2,1025.0,1.3,0,centre,P2 R +75 ms,2.324,False,P2_ankle_L,4.5,258,,False
+E163,63.986,1535,D,"mid impact, short decay",-30.6,10.75,1521,1286,2766,1.79e-06,2.15,6.0,889.0,-3.9,-26,right,,4.077,False,P2_hip_L,4.7,281,,False
+E164,64.331,1543,D,weak transient,-29.4,7.32,1085,1124,1910,1.11e-08,4.23,1.3,2626.0,-2.6,26,centre,P1 L -2 ms,4.857,False,P2_knee_R,5.2,284,,False
+E165,64.549,1549,D,weak transient,-28.9,5.97,1574,929,1734,1.71e-07,1.06,3.2,1288.0,-3.2,52,right,,,,P1_knee_R,2.6,234,,False
+E166,64.928,1558,D,"mid impact, short decay",-28.0,11.74,1599,1323,2754,5.79e-07,2.21,6.1,1123.0,-6.5,120,right,,,,P1_knee_L,1.4,253,,False
+E167,65.208,1564,D,"mid impact, short decay",-29.6,11.95,1220,979,1852,4.56e-07,2.19,7.2,1349.0,-6.2,0,right,,,,P1_knee_R,4.9,235,,False
+E168,65.426,1570,D,"mid impact, short decay",-28.7,11.48,1698,1286,3234,3.49e-05,2.4,6.8,1054.0,-6.2,-109,right,,,,P1_knee_R,4.7,229,,False
+E169,65.829,1579,D,"mid impact, short decay",-25.6,13.47,1898,1372,3164,0.000146,2.58,10.0,1010.0,-6.9,-26,right,P1 R -46 ms,,,P1_knee_L,2.1,262,,False
+E170,65.976,1583,D,"mid impact, longer decay",-26.9,13.78,1994,1615,3434,0.000512,2.02,20.7,209.0,-7.6,-47,right,,,,P1_hip_L,2.6,243,,False
+E171,66.163,1587,D,"mid impact, short decay",-28.1,8.47,1457,857,2309,2.56e-08,3.4,1.7,3177.0,5.2,0,left,P1 L +38 ms,,,P1_ankle_L,1.6,235,,False
+E172,66.619,1598,D,weak transient,-35.5,7.49,1324,974,2039,1.6e-09,-22.48,10.4,43.0,2.5,0,centre,P1 R -48 ms,,,P1_ankle_L,1.8,258,,False
+E173,66.75,1602,D,"mid impact, longer decay",-30.7,9.68,1540,671,1699,3.11e-06,2.62,15.4,5.0,-2.9,0,centre,P1 R +83 ms,,,P1_ankle_L,3.1,248,,False
+E174,67.376,1617,D,"mid impact, short decay",-25.1,14.16,1498,1246,2414,6.03e-08,2.0,5.5,1764.0,7.9,0,left,P1 R +43 ms,4.948,False,P1_ankle_L,4.8,298,,False
+E175,67.548,1621,D,"dull impact, short decay",-32.1,11.06,1053,831,1277,4.56e-06,1.88,14.6,357.0,-6.0,180,right,,4.83,False,P1_ankle_L,3.6,300,,False
+E176,67.738,1625,D,"mid impact, short decay",-27.7,9.32,1280,508,1559,1.37e-08,1.98,6.1,500.0,6.5,0,left,,4.471,False,P1_ankle_R,5.5,305,,False
+E177,67.897,1629,D,"mid impact, short decay",-27.2,16.35,1289,554,1254,2.48e-07,2.69,12.1,1115.0,4.8,-26,left,P2 R -20 ms; P2 L +64 ms,4.209,False,P2_hip_R,2.0,317,,False
+E178,68.115,1634,D,weak transient,-39.2,4.21,1665,2009,2543,1.95e-05,0.65,0.5,,2.8,23,centre,,3.961,False,P1_ankle_R,3.8,324,,False
+E179,69.768,1674,D,"mid impact, short decay",-27.5,14.3,1248,1036,1934,9.9e-07,6.71,8.9,1280.0,-3.1,0,right,P2 R +18 ms; P1 R +60 ms,2.539,False,P2_knee_R,3.0,278,,False
+E180,70.281,1686,D,weak transient,-32.7,6.91,1340,1467,1852,0.000235,-1.83,1.5,2912.0,2.8,-3,centre,,2.104,False,P1_ankle_L,2.5,282,,False
+E181,71.235,1709,D,"dull impact, short decay",-30.8,9.33,1100,582,1500,3.09e-07,1.65,7.7,451.0,3.0,-3,left,P1 R +27 ms,1.886,False,P1_knee_L,1.5,292,,False
+E182,71.335,1712,D,"mid impact, short decay",-27.7,11.36,1445,568,2180,2.35e-08,1.81,8.0,805.0,3.8,-52,left,,1.852,False,P1_hip_L,3.0,297,,False
+E183,71.652,1719,D,"dull impact, short decay",-30.7,10.59,999,856,1875,8.95e-06,6.0,11.0,229.0,1.4,-3,centre,P1 L -15 ms,1.686,False,P1_hip_L,2.1,306,,False
+E184,72.118,1730,D,"dull impact, short decay",-28.5,13.34,1081,820,1992,2.23e-06,5.1,8.2,1149.0,4.9,0,left,,1.441,False,P2_knee_R,2.4,339,,False
+E185,72.385,1737,D,"mid impact, short decay",-31.0,8.26,1432,1181,2156,1.16e-06,1.67,4.4,1358.0,-0.7,0,centre,P2 L -32 ms,1.301,False,P2_knee_L,2.6,367,,False
+E186,73.387,1761,D,"mid impact, short decay",-34.9,8.04,1264,1756,2520,6.43e-08,0.5,1.2,1482.0,0.3,-76,centre,,,,P2_knee_R,1.5,396,,False
+E187,74.485,1787,D,"mid impact, short decay",-17.5,15.17,1627,1435,3211,0.000141,4.15,10.8,860.0,-2.5,70,centre,P1 R -57 ms; P2 R -57 ms,0.335,False,P2_ankle_R,9.0,304,,False
+E188,76.373,1832,D,weak transient,-31.2,5.79,1585,1156,2777,4.45e-08,0.4,3.8,-208.0,-3.8,47,right,P2 L +81 ms,1.058,False,P1_ankle_R,5.0,218,,False
+E189,77.248,1853,D,"mid impact, short decay",-27.4,12.59,1414,1544,2602,1.1e-06,3.4,1.9,5012.0,-2.0,49,centre,,,,P2_ankle_L,6.4,239,,False
+E190,77.796,1867,D,"mid impact, longer decay",-21.7,19.42,1397,1414,2590,8.6e-05,6.83,17.3,894.0,-0.8,0,centre,,0.161,False,P1_ankle_R,12.2,230,,False
+E191,78.454,1882,D,"mid impact, longer decay",-27.2,13.46,1537,1093,2449,9.84e-06,8.69,15.5,237.0,-0.8,0,centre,P2 R +79 ms,0.211,False,P2_ankle_R,1.9,243,,False
+E192,78.753,1890,D,"mid impact, longer decay",-16.1,18.08,2256,1536,3434,0.0338,1.81,38.1,341.0,0.8,0,centre,,0.085,False,P2_ankle_R,4.5,276,contest at the boards,False
+E193,78.85,1892,D,"bright impact, short decay",-17.1,8.63,3543,2501,6082,0.0992,3.0,13.7,168.0,-0.6,-3,centre,,0.071,False,P2_ankle_R,4.9,280,,False
+E194,79.23,1901,D,"mid impact, short decay",-21.5,18.35,1387,928,2144,6.8e-07,4.25,12.4,910.0,0.3,0,centre,P2 L +63 ms,0.064,False,P2_ankle_L,7.7,277,,False
+E195,79.372,1904,D,weak transient,-29.6,7.06,2767,1518,4090,0.000206,1.96,7.8,383.0,0.6,0,centre,,0.048,False,P2_hip_R,4.5,283,,False
+E196,79.444,1906,D,"mid impact, longer decay",-15.0,22.91,1559,1355,3164,0.00224,9.33,33.2,447.0,1.1,-18,centre,P2 L -14 ms,0.073,False,P2_ankle_L,18.0,289,legs in contact; ball hidden,False
+E197,79.675,1912,D,"mid impact, short decay",-24.0,9.23,1995,1138,3258,3.02e-05,2.75,5.4,901.0,1.3,0,centre,,0.092,False,P2_ankle_R,6.2,309,,False
+E198,80.404,1929,D,"mid impact, short decay",-20.3,16.71,1265,1110,1934,1.64e-07,3.75,12.7,950.0,0.7,0,centre,P2 L +71 ms,0.039,True,P2_ankle_L,6.1,335,,False
+E199,80.707,1936,D,"bright impact, longer decay",-13.2,25.17,2906,2220,5309,0.0552,4.06,22.6,801.0,1.1,-52,centre,,0.056,False,P2_ankle_L,7.8,334,at the boards; ball has left,False
+E200,80.796,1939,D,weak transient,-22.4,1.74,1773,1819,2625,1.16e-08,0.12,0.0,,0.8,0,centre,P1 R -37 ms,0.055,False,P1_ankle_L,4.4,335,,False
+E201,81.327,1951,D,"mid impact, longer decay",-17.2,21.05,1733,1181,2766,0.00041,1.58,34.0,337.0,2.7,0,centre,P1 R -48 ms,0.507,False,P2_ankle_L,6.0,363,,False
+E202,81.656,1959,D,weak transient,-26.3,6.43,1514,1684,2356,8.41e-07,1.35,2.6,1531.0,0.8,23,centre,,0.895,False,P2_ankle_L,4.9,398,,False
+E203,83.439,2002,D,"mid impact, short decay",-26.7,12.73,1941,1311,2777,4.89e-07,2.65,11.1,904.0,-3.9,49,right,,1.202,False,P2_knee_L,1.2,422,,False
+E204,83.898,2013,D,"mid impact, short decay",-27.5,12.39,1557,1580,2414,8.39e-06,7.12,12.6,712.0,0.1,0,centre,,1.328,False,P2_ankle_R,2.2,398,,False
+E205,84.183,2020,D,"bright impact, short decay",-25.1,13.43,2760,2364,5051,6.3e-06,5.71,7.0,996.0,-3.8,0,right,,1.464,False,P2_knee_L,1.6,400,,False
+E206,84.663,2031,D,"mid impact, short decay",-28.7,10.55,1650,1432,2250,9.89e-06,0.96,7.8,815.0,-4.9,0,right,,1.482,False,P1_hip_R,1.8,392,,False
+E207,84.98,2039,D,"mid impact, short decay",-25.0,9.03,1377,1088,1934,1.62e-06,0.42,9.8,288.0,-3.1,49,right,,1.195,False,P1_knee_L,4.8,431,,False
+E208,85.353,2048,D,"mid impact, longer decay",-23.2,15.54,2345,1734,3305,7.14e-06,2.06,41.1,71.0,-1.9,0,centre,P1 L +20 ms; P1 R -22 ms; P2 R -64 ms,0.846,False,P2_knee_R,4.0,500,,False
+E209,86.59,2078,D,"bright impact, short decay",-26.7,10.7,3081,2822,4266,6.72e-05,1.33,6.6,956.0,1.3,-49,centre,P1 L -35 ms,,,P2_knee_R,4.9,378,,False
+E210,87.324,2095,D,weak transient,-27.9,7.97,1770,806,1980,2.68e-07,3.0,5.4,734.0,-1.2,0,centre,,0.587,False,P1_ankle_L,4.5,340,,False
+E211,88.069,2113,D,weak transient,-28.0,4.41,1802,1659,3223,4.89e-07,0.52,2.9,234.0,-0.3,0,centre,P1 R -14 ms,0.161,False,P2_hip_R,6.6,341,,False
+E212,88.254,2118,D,"mid impact, short decay",-25.2,9.14,1363,1190,2356,2.55e-07,1.71,5.2,701.0,0.0,0,centre,P1 L +4 ms,,,P2_knee_R,5.7,342,,False
+E213,89.162,2139,V,weak transient,-26.6,4.56,2637,1924,4570,2.16e-06,0.56,1.2,1259.0,1.0,0,centre,,,,P2_knee_R,5.1,331,,False
+E214,89.893,2157,V,weak transient,-30.7,5.48,917,941,1254,3.07e-08,1.75,0.7,,0.6,-3,centre,,,,P2_ankle_L,3.0,322,,False
+E215,90.466,2171,V,"mid impact, longer decay",-25.5,18.0,1455,1194,2191,0.000311,0.94,23.4,491.0,-0.2,0,centre,,,,P1_ankle_R,14.3,317,,False
+E216,90.616,2174,V,weak transient,-31.4,7.61,2092,1966,3879,7.17e-05,1.54,9.1,413.0,0.9,0,centre,P2 L -51 ms,0.009,True,P1_ankle_R,3.8,329,,False
+E217,91.017,2184,V,"mid impact, short decay",-23.7,12.28,1236,990,2273,1.51e-06,5.02,3.4,2688.0,-0.8,0,centre,,,,P1_knee_L,5.5,354,,False
+E218,91.673,2200,V,"mid impact, short decay",-35.8,9.1,2146,1091,3117,6.41e-06,2.12,5.4,571.0,-0.4,0,centre,,,,P2_ankle_R,0.6,384,,False
+E219,91.754,2202,V,"mid impact, short decay",-29.9,11.84,1219,757,1805,6.91e-07,2.6,11.2,728.0,-1.6,0,centre,,,,P2_ankle_L,3.1,392,,False
+E220,92.349,2216,V,"mid impact, short decay",-22.6,12.02,2021,1106,3094,2.33e-05,3.88,12.5,590.0,-1.0,0,centre,,,,P2_ankle_L,4.0,384,,False
+E221,92.486,2219,V,weak transient,-31.4,4.96,1400,1281,2695,1.59e-06,0.35,0.0,,-1.1,0,centre,,,,P2_ankle_L,7.8,395,,False
+E222,92.562,2221,V,"mid impact, longer decay",-18.6,19.44,1716,1086,2168,0.000101,6.65,28.6,445.0,0.1,-3,centre,,,,P2_ankle_R,0.6,396,,False
+E223,92.762,2226,V,"mid impact, longer decay",-15.9,19.51,2280,1415,4078,0.0113,2.77,19.1,621.0,-1.0,0,centre,,,,P2_ankle_L,7.2,445,only one player clearly visible at the boards,False
+E224,93.077,2233,V,"mid impact, longer decay",-23.2,14.14,1664,901,2555,0.000307,2.85,32.1,222.0,-1.7,73,centre,,,,P2_ankle_L,2.9,434,,False
+E225,94.11,2258,V,"dull impact, longer decay",-27.9,13.92,996,806,1219,3.24e-07,2.88,26.8,237.0,-1.5,0,centre,,,,P2_ankle_R,7.6,477,,False
+E226,94.325,2263,V,"mid impact, short decay",-31.8,11.7,1234,839,2086,2.26e-07,2.31,14.1,401.0,-1.7,0,centre,,,,P1_ankle_L,4.6,500,,False
+E227,94.435,2266,V,weak transient,-32.9,6.46,1138,746,1887,1.13e-07,0.73,1.0,2755.0,-3.1,0,right,,,,P1_ankle_R,0.4,497,,False
+E228,94.573,2269,V,weak transient,-32.7,3.98,3104,2314,5402,0.000186,0.4,0.0,,-0.9,0,centre,,,,P1_ankle_R,3.8,508,,False
+E229,94.772,2274,V,"mid impact, longer decay",-22.5,18.56,1326,842,2156,4.09e-05,3.35,19.5,739.0,-3.7,0,right,,,,P1_ankle_L,5.4,517,,False
+E230,94.91,2277,V,"mid impact, short decay",-28.6,11.18,1241,744,1676,1.38e-06,-18.27,6.3,1115.0,-2.6,0,centre,,,,P1_hip_R,2.6,527,,False
+E231,94.964,2279,V,"mid impact, short decay",-26.6,9.51,1297,1084,2168,9.49e-06,1.33,9.1,212.0,-1.6,0,centre,,,,P1_hip_R,2.1,512,,False
+E232,95.11,2282,V,"dull impact, short decay",-23.7,13.94,1148,938,2191,1.88e-08,1.9,13.0,642.0,-1.2,49,centre,,,,P1_ankle_R,1.4,525,,False
+E233,95.928,2302,V,weak transient,-36.2,-0.63,1075,1074,1254,9e-09,,0.0,,-1.8,44,centre,,0.008,True,P2_hip_L,3.4,505,,False
+E234,96.663,2319,V,"mid impact, longer decay",-23.3,13.37,1652,998,2215,2.27e-05,1.6,33.0,107.0,-4.0,0,right,,0.021,True,P2_knee_R,3.6,455,,False
+E235,96.863,2324,V,weak transient,-23.3,7.9,1507,996,2285,6.51e-09,1.58,5.8,538.0,-3.8,3,right,,0.019,True,P1_ankle_L,5.7,464,,False
+E236,96.982,2327,V,weak transient,-23.6,7.57,1709,1680,2766,0.0012,4.81,1.4,1777.0,-2.3,52,centre,,0.014,True,P1_ankle_L,5.2,451,,False
+E237,97.443,2338,V,"dull impact, short decay",-23.3,12.16,826,698,1172,7.91e-11,3.02,6.6,728.0,-1.5,0,centre,,0.043,False,P1_hip_R,1.9,451,,False
+E238,97.662,2343,V,"mid impact, short decay",-26.2,12.1,1330,1096,2062,2.41e-05,9.92,6.7,1478.0,-1.9,0,centre,P2 L +37 ms,0.038,True,P2_ankle_R,6.2,398,,False
+E239,98.033,2352,V,"mid impact, short decay",-22.4,9.92,1243,981,1945,6.05e-09,0.67,1.2,2885.0,-1.1,0,centre,,0.012,True,P2_knee_R,8.8,365,,False
+E240,98.582,2365,V,"mid impact, short decay",-24.1,10.45,2281,1309,3023,7.81e-08,1.6,6.9,749.0,-1.9,-34,centre,,0.006,True,P1_knee_L,4.8,355,,False
+E241,98.661,2367,V,weak transient,-28.5,4.57,2759,2575,4793,3.23e-06,0.44,0.0,,-0.9,31,centre,,0.004,True,P2_hip_L,6.1,368,,False
+E242,98.836,2372,V,"mid impact, longer decay",-23.9,12.92,1629,1282,2613,0.000367,1.6,41.2,157.0,-3.4,0,right,,0.02,True,P2_knee_R,8.9,362,,False
+E243,99.552,2389,V,"bright impact, longer decay",-25.1,11.01,2630,2119,4336,0.00584,3.38,16.6,331.0,-1.1,0,centre,,0.156,False,P1_knee_R,5.9,348,,False
+E244,100.0,2400,V,"mid impact, short decay",-20.3,10.2,2382,2392,5637,1.04e-08,4.38,1.8,3804.0,-3.0,-3,right,,0.227,False,P1_knee_R,6.0,329,,False
+E245,100.12,2402,V,weak transient,-18.8,7.24,1534,1415,2309,0.00103,1.46,2.0,2195.0,-2.1,0,centre,,0.104,False,P1_knee_R,4.2,320,,False
+E246,100.2,2404,V,"mid impact, short decay",-13.0,11.76,1651,1250,2871,0.000235,7.31,4.4,2187.0,1.1,-3,centre,,0.025,True,P2_ankle_R,10.6,342,contest,False
+E247,100.27,2406,V,weak transient,-16.6,5.32,1832,1604,3504,4.66e-08,1.25,2.2,1191.0,-0.9,-5,centre,P2 R -22 ms; P1 R -63 ms,0.045,False,P2_knee_R,6.2,332,contest,False
+E248,100.39,2409,V,weak transient,-18.5,3.56,1630,974,1945,1.11e-09,-20.5,1.5,928.0,-1.9,-47,centre,P1 R +57 ms,0.081,False,P2_ankle_R,6.1,349,,False
+E249,100.69,2416,V,weak transient,-23.0,5.79,1277,982,2098,5.97e-08,3.5,0.9,,0.8,-52,centre,P2 R +65 ms,0.006,True,P2_ankle_L,1.9,364,,False
+E250,100.77,2418,V,"mid impact, short decay",-20.8,10.85,1373,1050,2180,0.000251,2.21,8.9,979.0,1.5,0,centre,P1 R -63 ms,0.018,True,P2_ankle_L,3.3,381,,False
+E251,101.56,2437,V,weak transient,-29.8,7.04,701,776,1043,4.06e-08,-15.52,3.2,406.0,1.9,0,centre,,0.039,True,P1_knee_L,5.9,366,,False
+E252,102.26,2454,V,"mid impact, short decay",-25.9,10.16,1549,971,2309,5.42e-08,0.75,7.8,632.0,-0.2,0,centre,P1 R +52 ms,0.338,False,P1_knee_L,8.5,411,,False
+E253,102.4,2457,V,weak transient,-30.0,5.17,2503,1872,4594,1.31e-06,2.73,0.9,,2.2,-49,centre,,0.351,False,P1_knee_L,7.0,420,,False
+E254,102.53,2460,V,"mid impact, short decay",-23.9,11.72,1680,1672,1969,3.46e-05,6.19,11.4,364.0,2.3,-52,centre,,,,P1_knee_R,8.6,471,,False
+E255,102.67,2464,V,"mid impact, short decay",-28.6,9.55,1620,1007,2297,0.000108,1.77,13.0,119.0,3.5,-52,left,P2 R +45 ms,,,P2_hip_L,5.2,471,,False
+E256,102.95,2470,V,weak transient,-25.2,4.73,1393,1095,2625,9.06e-09,2.12,0.9,,-0.3,3,centre,,,,P1_knee_L,7.2,546,,False
+E257,103.55,2485,V,"dull impact, short decay",-21.2,12.65,1179,1280,2977,6.73e-08,2.88,9.8,881.0,-2.2,0,centre,,,,P1_knee_R,5.5,735,,False
+E258,104.81,2515,V,"mid impact, short decay",-21.1,8.93,1795,2267,4863,0.00637,0.98,3.2,2012.0,-3.1,0,right,,,,P2_ankle_L,4.5,712,,False
+E259,105.61,2534,V,"mid impact, longer decay",-24.1,10.53,1363,1678,1652,0.00126,3.06,28.4,158.0,-3.2,-47,right,,0.012,True,P1_knee_L,6.0,713,,False
+E260,106.08,2545,V,"mid impact, short decay",-22.3,10.2,1733,1904,2941,0.00275,3.17,5.7,1202.0,-1.7,99,centre,,,,P2_knee_L,9.8,681,,False
+E261,106.65,2559,V,"mid impact, longer decay",-21.4,11.32,1412,1146,2367,1.3e-05,5.06,20.6,285.0,-2.3,23,centre,,0.102,False,P2_knee_L,3.5,635,,False
+E262,106.76,2562,V,"mid impact, longer decay",-17.9,13.5,1948,1339,3035,0.000549,4.44,19.6,492.0,-3.2,52,right,,0.037,True,P2_ankle_L,4.0,630,,False
+E263,106.87,2564,V,"mid impact, longer decay",-16.8,12.48,1266,960,1980,9.37e-05,1.79,16.5,438.0,-2.3,26,centre,,0.016,True,P2_knee_L,4.0,641,bodies locked together; ball at frame edge,False
+E264,107.11,2570,V,weak transient,-29.5,4.19,953,881,1371,1.88e-08,0.88,0.7,,-1.7,26,centre,,0.068,False,P1_hip_L,6.1,638,,False
+E265,107.21,2573,V,"mid impact, longer decay",-18.5,17.76,1919,1708,2906,0.00136,6.19,71.6,154.0,-2.3,42,centre,,,,P2_ankle_R,1.0,527,,False
+E266,107.61,2582,V,"mid impact, short decay",-22.2,9.63,2118,1692,3609,1.94e-06,0.92,6.0,799.0,-2.5,0,centre,,,,P2_hip_R,2.5,461,,False
+E267,107.71,2585,V,"mid impact, short decay",-19.6,14.59,1369,1092,2109,0.000122,1.08,12.7,868.0,-3.3,0,right,,,,P2_knee_R,4.4,624,,False
+E268,108.15,2595,V,"bright impact, short decay",-14.7,17.45,3613,2543,6480,9.89e-05,1.58,7.4,1779.0,-5.8,70,right,P2 R -17 ms,,,P2_ankle_L,4.4,613,ball at far player's foot,False
+E269,108.69,2608,V,"mid impact, short decay",-19.9,16.46,1227,879,1734,3.76e-06,4.79,7.1,1587.0,-2.5,0,centre,,0.16,False,P1_hip_L,2.6,483,,False
+E270,108.85,2612,V,"mid impact, longer decay",-19.6,19.02,1806,1205,2684,0.000585,1.65,87.1,66.0,-3.9,26,right,,0.295,False,P2_knee_R,2.8,455,,False
+E271,109.04,2616,V,"mid impact, short decay",-18.9,16.62,1505,854,2156,1.79e-07,2.17,3.4,3837.0,-2.9,73,centre,,0.432,False,P2_hip_L,4.0,431,,False
+E272,109.26,2622,V,"dull impact, short decay",-23.3,15.59,1102,1007,2004,8.52e-06,2.5,10.4,690.0,-2.1,52,centre,P2 L +10 ms,0.535,False,P2_knee_R,3.6,393,,False
+E273,109.97,2639,V,"mid impact, short decay",-23.8,10.94,1303,1454,2555,1.21e-05,12.71,5.5,908.0,-2.0,52,centre,P2 L +95 ms,0.058,False,P1_hip_L,7.1,349,,False
+E274,110.39,2649,V,"mid impact, short decay",-21.0,17.94,1303,1446,2613,2e-05,3.71,12.3,835.0,-2.5,44,centre,,0.045,False,P2_knee_R,1.7,319,,False
+E275,110.85,2660,V,"mid impact, short decay",-23.9,16.51,1664,795,2543,1.67e-06,1.79,12.5,1063.0,-4.5,49,right,P1 R +17 ms,0.066,False,P1_ankle_R,13.4,316,,False
+E276,110.99,2663,V,"dull impact, short decay",-33.5,8.76,1096,1019,1582,1.88e-07,1.29,4.7,600.0,-1.6,-39,centre,,0.025,True,P1_ankle_R,17.3,349,,False
+E277,111.32,2671,V,"mid impact, longer decay",-23.6,14.92,1211,908,1980,2.19e-05,4.58,15.5,675.0,-2.2,23,centre,P1 L +28 ms,0.027,True,P1_knee_L,7.5,370,,False
+E278,111.47,2675,V,"dull impact, short decay",-25.9,9.23,1127,768,1805,1.23e-08,4.08,3.4,1417.0,-4.5,26,right,P2 L +53 ms,0.015,True,P1_ankle_L,5.5,381,,False
+E279,111.76,2682,V,"dull impact, longer decay",-29.7,13.79,929,780,1266,1.01e-05,4.58,17.8,324.0,-2.3,0,centre,,,,P1_ankle_R,3.6,429,,False
+E280,112.25,2694,V,"mid impact, longer decay",-14.1,17.94,1856,1267,3000,5.35e-05,3.9,44.4,178.0,-1.5,0,centre,,0.042,False,P2_hip_L,4.1,390,ball struck,False
+E281,112.46,2699,V,"mid impact, short decay",-24.9,11.77,1381,991,2168,8.87e-05,0.92,7.6,749.0,-0.8,0,centre,,0.308,False,P1_ankle_R,5.3,382,,False
+E282,112.58,2701,V,weak transient,-23.8,4.16,2371,979,2379,4.34e-10,0.67,1.2,107.0,-0.6,0,centre,P2 L -45 ms,0.346,False,P1_knee_R,4.5,392,,False
+E283,113.21,2717,V,"mid impact, short decay",-27.6,9.76,1484,1123,2367,2.57e-07,3.62,3.4,1976.0,-0.8,-29,centre,,1.206,False,P1_ankle_R,11.9,371,,False
+E284,113.87,2732,V,"mid impact, short decay",-23.7,11.51,1400,1341,2684,8.67e-05,2.17,6.4,1090.0,0.9,-3,centre,,1.832,False,P2_ankle_R,3.7,367,,False
+E285,114.2,2740,V,"mid impact, short decay",-24.3,10.47,1438,1268,2484,3.27e-06,3.92,12.0,464.0,1.6,0,centre,P2 L -50 ms,2.318,False,P2_ankle_R,5.4,376,,False
+E286,114.43,2746,V,"mid impact, short decay",-29.9,8.77,2110,1798,3375,3.04e-07,0.81,5.1,1108.0,2.9,-57,centre,,2.861,False,P1_hip_L,6.2,364,,False
+E287,115.02,2760,V,"mid impact, short decay",-27.9,8.4,2418,2089,4816,5.36e-08,0.56,3.9,664.0,0.6,0,centre,P1 R -22 ms,3.615,False,P2_knee_R,5.1,336,,False
+E288,115.31,2767,V,weak transient,-28.8,7.21,2098,1511,2977,6.26e-06,1.67,1.2,1971.0,1.6,0,centre,,,,P1_knee_R,9.8,316,,False
+E289,116.06,2785,V,"mid impact, short decay",-29.7,10.64,2053,1834,2590,1.95e-05,3.17,4.6,1866.0,-6.0,0,right,,4.314,False,P2_knee_L,12.2,266,,False
+E290,119.51,2868,V,"bright impact, short decay",-21.3,9.71,2894,2416,3762,0.00457,1.4,10.1,352.0,-1.6,0,centre,,0.061,False,P2_hip_L,1.4,339,,False
+E291,119.58,2869,V,"dull impact, longer decay",-13.2,14.58,820,882,1043,3.58e-05,3.6,16.3,363.0,-1.1,3,centre,P2 L -3 ms,0.047,False,P2_hip_L,1.9,344,ball struck,False
+E292,119.91,2877,V,"mid impact, short decay",-22.5,12.6,1772,2004,3246,0.000142,2.81,12.1,380.0,-0.3,3,centre,P1 R -48 ms,0.02,True,P2_knee_L,3.4,352,,False
+E293,119.98,2879,V,"mid impact, short decay",-20.1,10.2,1841,1115,2637,2.79e-08,1.54,2.6,2887.0,-2.2,3,centre,P1 R +22 ms; P2 R -20 ms,0.028,True,P1_knee_L,3.6,360,,False
+E294,120.41,2889,V,"mid impact, short decay",-19.8,18.66,1587,1056,2074,2e-06,2.06,12.2,1076.0,-5.1,49,right,,0.041,False,P1_ankle_R,3.3,398,,False
+E295,120.98,2903,V,"mid impact, short decay",-27.0,11.14,1710,1608,2953,1.35e-05,7.71,5.8,847.0,-3.2,52,right,P2 L -20 ms,0.029,True,P1_ankle_R,4.8,388,,False
+E296,122.23,2933,V,"dull impact, longer decay",-21.5,17.73,922,1081,1371,2.75e-05,0.71,18.1,622.0,-1.8,47,centre,P1 L -20 ms; P2 R -62 ms,,,P1_knee_R,5.2,404,,False
+E297,122.44,2938,V,"mid impact, short decay",-25.6,13.66,1696,1414,2086,1.13e-05,3.33,12.3,539.0,4.8,-49,left,P1 L -60 ms,,,P2_hip_L,5.4,392,,False
+E298,122.7,2944,V,"mid impact, short decay",-25.4,8.33,1484,1195,2344,1.95e-07,1.21,3.6,1363.0,3.5,-3,left,P1 R +33 ms,,,P1_knee_L,6.1,414,,False
+E299,123.98,2975,V,"mid impact, short decay",-20.1,17.07,1587,921,1887,6.76e-06,2.52,11.6,1198.0,1.0,-5,centre,,,,P2_knee_L,2.9,667,,False
+E300,124.22,2981,V,"dull impact, short decay",-20.8,13.66,947,753,1441,1.91e-07,8.35,13.3,666.0,-1.9,78,centre,,,,P2_ankle_L,3.3,620,,False
+E301,124.34,2984,V,"mid impact, short decay",-21.5,14.96,1455,881,1652,6.76e-06,2.44,6.4,1787.0,-0.5,-3,centre,,,,P2_ankle_L,2.5,647,,False
+E302,124.41,2985,V,"mid impact, longer decay",-19.8,12.85,1672,1000,2332,2.86e-05,5.19,17.6,209.0,-1.2,0,centre,,,,P2_ankle_L,3.2,626,,False
+E303,124.53,2988,V,"mid impact, longer decay",-13.2,25.22,2371,2000,4324,0.0672,1.79,29.7,581.0,-1.2,0,centre,,0.005,True,P2_ankle_L,1.6,589,bodies together; ball nearby,False
+E304,124.65,2991,V,"mid impact, longer decay",-10.7,25.61,1603,1822,2977,0.0364,1.35,26.3,734.0,-0.8,0,centre,,0.012,True,P2_ankle_R,5.3,587,bodies together; ball nearby,False
+E305,125.04,3000,V,"mid impact, short decay",-16.7,15.95,1705,1728,3059,0.000909,0.65,5.1,2336.0,-2.4,-3,centre,,,,P2_ankle_R,4.0,558,ball struck,False
+E306,125.1,3002,V,"mid impact, short decay",-20.2,9.04,1585,981,1980,2.38e-07,0.75,3.0,1831.0,-0.8,0,centre,,,,P2_ankle_R,4.0,550,,False
+E307,125.21,3005,V,"dull impact, longer decay",-18.4,19.64,835,770,1113,0.000131,12.0,34.9,290.0,-2.3,0,centre,P2 R +2 ms,,,P2_ankle_L,1.4,579,,False
+E308,125.32,3007,V,weak transient,-28.3,6.08,2251,2008,3797,0.000175,0.88,2.1,1438.0,-0.5,21,centre,,,,P2_ankle_L,2.5,586,,False
+E309,125.88,3021,V,"mid impact, longer decay",-24.7,17.14,1257,976,2016,1.75e-06,5.75,18.6,650.0,-4.0,0,right,,,,P1_ankle_L,4.5,572,,False
+E310,126.1,3026,V,"mid impact, longer decay",-23.1,16.84,1406,945,2168,2.94e-05,2.42,19.3,389.0,-3.8,0,right,,,,P2_knee_R,5.6,558,,False
+E311,126.85,3044,V,"bright impact, longer decay",-13.4,20.09,2714,1769,4512,0.0467,10.71,20.3,687.0,-2.5,0,centre,,0.029,True,P2_knee_R,6.0,557,ball at a foot,False
+E312,127.25,3054,V,"mid impact, short decay",-23.7,10.47,1353,936,2191,1.21e-07,4.69,5.5,1392.0,-0.4,0,centre,,0.149,False,P1_knee_L,4.6,479,,False
+E313,127.33,3055,V,weak transient,-25.5,7.76,1834,2171,4336,0.000647,2.98,13.8,147.0,-0.4,-3,centre,P1 L -45 ms,0.21,False,P1_ankle_R,6.0,472,,False
+E314,127.58,3061,V,"mid impact, longer decay",-26.0,9.88,2075,1649,3281,7.12e-06,5.46,20.9,168.0,0.0,-47,centre,P1 R -45 ms,0.392,False,P1_ankle_R,4.2,442,,False
+E315,127.78,3066,V,"mid impact, longer decay",-25.9,14.97,1729,743,2227,2.3e-07,4.52,16.1,783.0,0.3,0,centre,,0.607,False,P2_hip_L,2.6,393,,False
+E316,127.85,3068,V,"mid impact, short decay",-23.7,10.11,1645,800,2262,1.08e-07,1.44,5.0,897.0,0.7,-49,centre,P2 L -67 ms,0.623,False,P2_knee_R,2.5,391,,False
+E317,129.47,3107,V,"mid impact, longer decay",-23.0,14.99,1423,880,2402,1.91e-05,3.27,43.1,190.0,-1.5,0,centre,P2 L +95 ms,0.487,False,P2_ankle_R,2.8,263,,False
+E318,130.56,3133,V,"dull impact, short decay",-24.8,19.94,1092,879,2004,6.44e-07,4.17,14.2,1052.0,2.1,0,centre,,1.357,False,P2_knee_L,4.3,303,,False
+E319,130.95,3142,V,"mid impact, short decay",-22.2,14.68,1848,1436,2941,2.02e-07,3.62,4.8,2491.0,2.8,0,centre,,1.295,False,P1_knee_R,4.2,363,,False
+E320,131.06,3145,V,"dull impact, short decay",-23.1,13.75,1164,874,1980,6.82e-07,4.38,12.1,739.0,2.0,-5,centre,,1.32,False,P1_ankle_R,3.6,360,,False
+E321,131.22,3149,V,"dull impact, short decay",-26.0,14.66,1097,887,1816,4.5e-06,7.25,9.9,946.0,2.1,-73,centre,,1.301,False,P2_ankle_R,3.2,365,,False
+E322,131.41,3153,V,"mid impact, longer decay",-18.7,22.44,1836,1035,2379,0.0125,2.33,39.0,301.0,3.1,-86,left,,1.243,False,P2_knee_R,2.3,393,,False
+E323,131.5,3156,V,weak transient,-36.1,-5.11,2041,1490,3176,1.63e-08,,0.0,,-0.0,0,centre,,1.262,False,P2_knee_R,6.7,403,,False
+E324,131.65,3159,V,"mid impact, short decay",-27.6,14.73,1249,987,2262,2.52e-06,2.92,12.1,643.0,2.0,-3,centre,,,,P2_knee_R,4.1,429,,False
+E325,131.77,3162,V,weak transient,-32.1,7.45,1011,887,1312,9.23e-07,3.58,1.3,2906.0,-1.2,0,centre,,,,P1_ankle_L,3.4,445,,False
+E326,132.18,3172,V,"mid impact, short decay",-24.7,12.72,1748,1179,2977,1.1e-05,6.79,14.4,265.0,0.6,0,centre,P2 L -28 ms,,,P1_ankle_R,8.1,445,,False
+E327,132.56,3181,V,weak transient,-30.9,5.97,1426,2339,2227,5.94e-07,1.46,2.5,1470.0,0.9,-5,centre,P2 R -65 ms,,,P1_ankle_R,4.3,415,,False
+E328,132.93,3190,V,"mid impact, longer decay",-17.3,22.17,1249,1080,2320,0.000262,12.69,39.8,470.0,1.0,0,centre,P1 L -28 ms; P2 L -70 ms,0.898,False,P2_knee_L,4.8,359,,False
+E329,133.47,3203,V,"mid impact, short decay",-27.2,10.68,1765,849,2285,8.13e-08,7.42,3.9,2046.0,1.6,0,centre,,1.546,False,P1_ankle_R,6.9,342,,False
+E330,133.56,3205,V,"mid impact, short decay",-24.7,10.92,1281,1019,1793,1.64e-06,2.6,6.6,984.0,2.1,0,centre,P2 R +18 ms,1.598,False,P1_ankle_L,5.5,351,,False
+E331,133.89,3213,V,"mid impact, short decay",-26.8,11.3,1444,1295,2285,6.03e-07,4.19,7.4,1132.0,-1.9,0,centre,,1.896,False,P1_knee_R,3.9,350,,False
+E332,134.11,3218,V,"mid impact, longer decay",-26.2,15.38,1342,1003,1957,5.05e-05,7.48,34.9,257.0,-3.4,0,right,,1.953,False,P2_ankle_R,4.6,380,,False
+E333,134.17,3220,V,weak transient,-28.0,4.84,1721,1384,2133,3.06e-07,1.85,3.5,330.0,-4.2,138,right,P1 R -38 ms,1.951,False,P2_ankle_R,2.8,376,,False
+E334,134.39,3225,V,"dull impact, short decay",-27.5,8.33,1136,946,1934,1.19e-08,4.75,3.8,1211.0,-3.9,0,right,,1.861,False,P2_knee_R,4.9,384,,False
+E335,134.66,3231,V,"mid impact, longer decay",-30.0,15.68,1489,921,2344,4.13e-07,1.92,38.8,238.0,-4.6,26,right,,1.715,False,P2_knee_R,1.6,379,,False
+E336,134.86,3236,V,"mid impact, short decay",-28.7,9.31,1771,974,2414,2.13e-06,2.31,5.6,879.0,-3.6,-23,right,,1.628,False,P1_hip_R,2.9,355,,False
+E337,135.18,3244,V,"mid impact, short decay",-25.3,10.22,1884,880,2391,4.92e-07,1.98,4.6,1474.0,-3.7,52,right,P2 L +13 ms,1.462,False,P2_knee_R,2.6,334,,False
+E338,135.71,3257,V,weak transient,-33.8,5.09,1276,1321,2074,1.6e-05,2.06,0.9,,-1.0,0,centre,P2 R -40 ms,1.125,False,P2_hip_L,2.4,295,,False
+E339,135.83,3259,V,"mid impact, short decay",-27.1,14.56,1909,1586,3387,4.02e-08,4.98,5.2,2428.0,-2.5,0,centre,P2 R +80 ms,1.068,False,P1_knee_R,3.3,287,,False
+E340,136.33,3271,V,"mid impact, short decay",-29.1,9.1,1479,983,2238,2.29e-07,5.98,5.2,1078.0,-2.5,23,centre,,1.078,False,P2_knee_L,2.8,260,,False
+E341,136.49,3275,V,weak transient,-34.3,3.53,2450,1184,3281,2.26e-07,0.33,1.5,329.0,-3.0,0,right,P2 L +32 ms,1.187,False,P1_knee_R,2.0,264,,False
+E342,137.51,3300,V,"dull impact, short decay",-28.1,12.39,1034,720,1723,7.68e-08,1.98,9.2,627.0,-3.8,5,right,,1.096,False,P2_knee_R,1.6,270,,False
+E343,137.68,3304,V,"dull impact, short decay",-27.7,11.14,884,922,1500,1.17e-08,1.67,8.4,627.0,-0.6,0,centre,,0.977,False,P2_knee_L,3.0,290,,False
+E344,137.93,3310,V,"mid impact, short decay",-24.3,14.97,1718,1094,2730,2.59e-06,1.98,6.0,1669.0,-3.3,0,right,P1 L -70 ms,0.873,False,P2_knee_R,3.2,311,,False
+E345,138.22,3317,V,weak transient,-40.0,4.54,1600,1584,3129,6.83e-06,2.21,3.4,370.0,-1.2,0,centre,,0.632,False,P1_hip_L,2.7,342,,False
+E346,138.44,3322,V,"mid impact, short decay",-30.6,11.06,1497,1023,2297,4.93e-06,13.71,7.9,830.0,-3.5,0,right,,0.496,False,P2_ankle_L,3.2,357,,False
+E347,138.71,3329,V,"mid impact, short decay",-29.5,8.85,2064,673,2438,6.71e-07,2.25,10.6,24.0,-1.0,0,centre,,0.354,False,P2_hip_R,2.2,385,,False
+E348,138.87,3332,V,"mid impact, short decay",-25.1,13.15,1899,1799,2965,0.000112,2.71,5.7,1276.0,-0.8,0,centre,P1 L -5 ms; P2 R +78 ms,0.392,False,P1_knee_R,5.8,424,,False
+E349,139.43,3346,V,"mid impact, longer decay",-23.4,16.7,1276,1046,2121,2.08e-05,6.94,27.3,197.0,-0.1,0,centre,,,,P2_hip_L,5.7,484,,False
+E350,140.62,3374,V,"mid impact, longer decay",-24.0,11.69,1936,1167,2707,0.000566,3.38,15.5,156.0,0.5,0,centre,P1 L -5 ms,,,P1_knee_R,3.4,371,,False
+E351,140.72,3377,V,weak transient,-25.6,4.5,2187,1722,3469,0.000194,0.73,0.7,,1.2,-26,centre,P1 L +95 ms,,,P1_knee_R,5.0,359,,False
+E352,141.17,3388,V,"mid impact, short decay",-13.7,21.24,1910,1499,3305,0.00121,6.54,8.8,1507.0,1.2,-39,centre,,,,P1_hip_L,4.7,395,running; ball ahead,False
+E353,141.24,3389,V,weak transient,-24.5,1.63,2569,2108,4688,2.01e-08,0.71,0.0,,3.2,0,left,,,,P1_ankle_R,6.3,411,,False
+E354,141.37,3392,V,weak transient,-30.8,1.12,1601,1904,2203,3.37e-07,0.67,0.0,,0.7,0,centre,,,,P1_knee_R,6.9,405,,False
+E355,141.6,3398,V,"mid impact, longer decay",-20.9,15.62,1641,1401,3000,1.99e-05,0.96,15.3,568.0,0.2,-23,centre,,,,P1_knee_R,13.3,424,,False
+E356,142.03,3408,V,"mid impact, short decay",-20.8,12.71,2079,1891,3691,0.00112,0.69,13.1,384.0,1.1,-47,centre,P1 L -53 ms,0.034,True,P2_knee_R,22.7,416,,False
+E357,142.1,3410,V,weak transient,-23.4,6.67,1554,2096,2379,2.89e-07,0.46,0.9,,-1.4,0,centre,P1 L +17 ms,0.025,True,P2_knee_R,12.9,391,,False
+E358,143.32,3439,V,"mid impact, short decay",-25.7,14.05,1526,959,2227,2.45e-06,2.98,7.4,1318.0,-2.4,3,centre,P2 R -55 ms,0.599,False,P1_knee_L,6.1,390,,False
+E359,145.49,3491,V,"mid impact, short decay",-31.6,9.81,1488,1358,2027,2.94e-06,1.92,6.0,768.0,-4.6,23,right,,4.945,False,P1_knee_L,4.1,285,,False
+E360,145.77,3498,V,"mid impact, short decay",-28.2,14.4,1244,1109,1758,7.76e-07,4.35,8.9,1272.0,-5.5,-3,right,,5.145,False,P1_ankle_L,10.8,304,,False
+E361,145.93,3502,V,weak transient,-31.4,7.71,1946,1280,2309,3.7e-07,0.77,7.2,518.0,-5.9,49,right,P1 L -28 ms; P1 R +55 ms,5.534,False,P1_ankle_R,14.2,281,,False
+E362,146.11,3506,V,"mid impact, short decay",-28.8,12.22,1841,1428,2648,2.98e-06,2.06,11.4,617.0,-7.4,96,right,,,,P1_hip_R,2.3,262,,False
+E363,146.2,3508,V,"mid impact, short decay",-28.9,9.15,1900,1421,3422,3.26e-08,1.08,3.6,1774.0,-5.9,47,right,,,,P1_hip_R,2.3,266,,False
+E364,146.4,3513,V,"mid impact, short decay",-34.0,8.72,1336,1299,2473,2.65e-07,3.54,13.9,-63.0,3.1,-3,left,P1 R -17 ms,,,P1_knee_R,1.7,259,,False
+E365,146.51,3516,V,"dull impact, short decay",-31.9,8.79,1007,689,1559,6.45e-08,4.44,3.2,1626.0,-6.8,-26,right,P1 R +93 ms,,,P1_knee_L,2.2,257,,False
+E366,146.64,3519,V,"mid impact, short decay",-32.7,9.49,1978,1456,2941,2.98e-07,2.54,2.4,2958.0,-4.3,0,right,,,,P1_knee_L,4.0,251,,False
+E367,146.77,3522,V,"dull impact, short decay",-28.1,14.04,1182,1043,2016,1.9e-05,2.06,11.5,615.0,-6.9,0,right,,,,P1_ankle_R,1.7,232,,False
+E368,147.47,3539,V,"mid impact, short decay",-35.2,12.66,1569,1077,2285,1.24e-07,0.85,10.2,932.0,5.7,-52,left,P1 L +95 ms,,,P1_ankle_L,1.7,239,,False
+E369,148.79,3570,V,"mid impact, longer decay",-30.4,17.18,1415,688,1934,5.78e-06,4.83,91.0,34.0,4.7,0,left,,5.831,False,P2_knee_L,11.6,247,,False
+E370,149.0,3576,V,weak transient,-39.0,3.64,1846,1676,3609,1.03e-05,0.79,0.6,,3.6,-73,left,,5.726,False,P1_knee_L,3.9,242,,False
+E371,149.25,3582,V,weak transient,-36.0,3.23,1046,1071,2133,3.66e-09,0.52,0.0,,1.8,0,centre,,5.234,False,P1_ankle_R,3.0,239,,False
+E372,149.46,3587,V,"mid impact, short decay",-37.7,10.76,1497,962,2121,6.87e-07,2.73,6.5,947.0,-1.5,0,centre,,,,P1_hip_R,3.1,245,,False
+E373,149.9,3597,V,"mid impact, longer decay",-27.2,17.14,1686,1097,2227,2.52e-06,1.98,51.5,123.0,2.1,-3,centre,,,,P1_knee_L,3.6,228,,False
+E374,151.29,3630,V,weak transient,-26.1,7.63,643,476,656,6.25e-07,0.0,1.5,3018.0,-1.3,26,centre,,1.828,False,P1_knee_L,4.5,194,,False
+E375,151.44,3634,V,weak transient,-23.2,4.18,1559,1654,2262,0.000452,0.38,0.7,,-1.6,-3,centre,,1.585,False,P1_knee_R,4.5,193,,False
+E376,151.98,3647,V,weak transient,-23.6,3.21,1004,1018,1289,1.07e-06,0.0,0.8,,-1.6,-26,centre,,1.181,False,P1_ankle_R,4.7,208,,False
+E377,153.7,3688,V,"mid impact, short decay",-32.2,8.21,1600,1073,2098,6.41e-06,1.35,3.0,1744.0,-1.4,0,centre,P2 L +33 ms,1.149,False,P2_knee_R,2.8,243,,False
+E378,154.08,3697,V,"mid impact, longer decay",-18.5,16.14,1568,1352,2730,0.000194,10.4,37.6,227.0,2.4,-52,centre,P1 R -45 ms,1.325,False,P1_ankle_R,2.2,241,,False
+E379,154.77,3714,V,"mid impact, short decay",-31.7,10.29,2030,1458,3305,5.27e-05,0.62,9.9,419.0,-1.3,0,centre,,1.13,False,P2_knee_R,3.1,269,,False
+E380,155.19,3724,V,"mid impact, longer decay",-24.1,12.2,1375,1061,2238,1.65e-05,3.98,17.5,398.0,-0.1,0,centre,P2 L -18 ms,0.913,False,P2_knee_R,5.4,250,,False
+E381,155.51,3732,V,"mid impact, short decay",-20.9,11.16,1864,1611,3785,1.49e-06,4.02,3.8,2115.0,-0.7,0,centre,P1 R +10 ms; P2 R +93 ms,0.904,False,P2_ankle_L,6.8,245,,False
+E382,156.2,3748,V,weak transient,-27.0,4.58,1467,1531,2637,0.000321,0.54,1.8,993.0,-1.1,0,centre,P1 R -8 ms,1.275,False,P1_knee_L,5.1,210,,False
+E383,158.16,3795,V,"mid impact, short decay",-25.5,8.83,2004,1548,2988,2.11e-07,4.35,5.6,829.0,-1.4,26,centre,P2 R -7 ms,0.794,False,P2_knee_L,4.6,347,,False
+E384,158.22,3797,V,"mid impact, short decay",-22.4,9.92,1866,1314,2871,3.63e-06,1.27,3.7,1415.0,2.0,0,centre,P2 R +53 ms,0.773,False,P2_knee_L,5.7,352,,False
+E385,158.34,3800,V,"mid impact, short decay",-25.3,12.91,1528,1041,2086,5.18e-07,2.0,6.6,1362.0,3.0,-29,left,,0.718,False,P2_knee_L,3.1,368,,False
+E386,158.95,3814,V,"mid impact, short decay",-26.1,10.18,1294,1352,2273,8.73e-07,1.83,9.5,351.0,-0.8,0,centre,P2 L -8 ms,0.6,False,P1_ankle_L,6.5,387,,False
+E387,159.29,3822,V,"mid impact, short decay",-26.5,11.72,2263,1643,2918,1.02e-05,0.98,4.6,1567.0,-2.8,3,centre,,0.799,False,P1_knee_L,6.0,363,,False
+E388,160.01,3840,V,"mid impact, longer decay",-17.7,15.86,1596,1421,2859,0.000268,2.79,30.8,227.0,0.1,0,centre,P1 R -32 ms,1.14,False,P1_ankle_R,4.1,278,,False
+E389,161.55,3877,V,"mid impact, short decay",-25.3,8.93,2150,1778,3621,1.14e-07,2.73,5.3,995.0,-3.5,0,right,P2 R +50 ms,2.051,False,P2_knee_L,3.5,237,,False
+E390,161.74,3881,V,weak transient,-32.2,3.43,4545,3336,7723,3.77e-08,0.42,0.0,,-0.1,0,centre,,2.083,False,P1_knee_R,4.6,250,,False
+E391,162.27,3894,V,"dull impact, short decay",-25.6,17.12,1107,1148,2180,7.44e-07,5.42,11.9,805.0,-2.7,0,centre,,1.318,False,P2_hip_R,4.0,308,,False
+E392,162.98,3911,V,"mid impact, longer decay",-24.8,14.16,1361,881,2285,8.96e-07,3.96,28.8,81.0,-0.2,0,centre,P2 L +63 ms,0.38,False,P1_ankle_R,5.7,390,,False
+E393,163.13,3915,V,"mid impact, short decay",-21.1,13.67,1589,1035,3188,1.62e-08,2.94,12.5,950.0,-1.5,0,centre,P2 R +5 ms,,,P1_ankle_R,5.9,412,,False
+E394,163.64,3927,V,"dull impact, short decay",-20.9,15.26,1154,649,1863,1.73e-08,1.96,8.7,1114.0,0.9,-5,centre,,0.189,False,P2_ankle_R,6.8,448,,False
+E395,164.08,3937,V,weak transient,-30.9,3.61,1428,1526,1840,0.000193,0.17,0.0,,-2.3,0,centre,P1 R +80 ms,0.233,False,P1_knee_L,4.4,459,,False
+E396,164.33,3943,V,"dull impact, short decay",-25.6,13.52,1197,732,1641,1.77e-06,4.65,3.1,3089.0,-1.8,0,centre,,0.272,False,P2_ankle_R,2.9,475,,False
+E397,164.9,3957,V,"mid impact, short decay",-19.1,14.51,1515,895,2215,3.07e-07,2.38,7.3,1459.0,-1.5,0,centre,,0.005,True,P1_knee_R,5.5,522,,False
+E398,166.12,3986,V,"mid impact, short decay",-24.8,12.1,1379,1313,2227,5.26e-06,3.48,8.6,788.0,4.5,-26,left,,,,P1_ankle_L,7.7,720,,False
+E399,166.48,3995,V,"mid impact, short decay",-23.1,13.24,1382,880,2109,3.33e-07,2.29,12.3,771.0,5.9,26,left,P1 R -62 ms,,,P1_ankle_L,5.2,710,,False
+E400,167.22,4013,V,"mid impact, longer decay",-25.1,12.41,1334,981,1770,1.82e-07,4.38,27.5,44.0,7.2,39,left,,,,P1_ankle_L,2.2,214,,False
+E401,167.74,4025,V,weak transient,-24.7,7.25,811,583,855,1.79e-08,1.46,4.8,210.0,7.1,0,left,P1 R +73 ms,,,P1_knee_L,4.3,240,,False
+E402,168.18,4036,V,"mid impact, short decay",-31.7,8.92,2466,1472,3727,2.06e-06,2.5,4.6,1564.0,-7.7,-26,right,P2 L +13 ms,,,P2_ankle_L,2.5,452,,False
+E403,168.66,4047,V,"mid impact, longer decay",-28.9,11.66,1539,1051,2262,2.96e-06,1.12,26.9,219.0,5.0,-23,left,,,,P2_knee_L,3.3,389,,False
+E404,168.89,4053,V,"mid impact, longer decay",-28.4,13.72,1284,1344,2215,3.13e-06,3.12,17.1,367.0,1.8,-23,centre,,,,P2_knee_L,3.2,385,,False
+E405,169.0,4056,V,"mid impact, short decay",-26.5,9.73,1292,1187,2426,1.45e-08,3.73,3.6,1704.0,2.6,3,centre,P2 L +0 ms,,,P2_knee_R,6.7,374,,False
+E406,169.83,4075,V,"mid impact, short decay",-28.1,12.18,1265,871,1957,2.62e-07,2.75,5.8,1421.0,-6.6,0,right,,,,P2_knee_L,2.6,398,,False
+E407,170.0,4080,V,"mid impact, short decay",-21.4,14.97,1342,934,2262,8.07e-09,1.0,7.5,1426.0,-9.0,0,right,,,,P2_knee_R,3.6,388,,False
+E408,170.43,4090,V,"mid impact, short decay",-27.2,12.33,1547,1033,2297,6.25e-05,5.83,6.2,1304.0,0.3,0,centre,,,,P2_hip_R,1.9,408,,False
+E409,171.13,4107,V,"bright impact, longer decay",-25.9,12.51,2501,2493,5719,0.00702,5.81,16.5,403.0,-0.1,0,centre,P1 L -37 ms,2.344,False,P1_knee_R,4.4,414,,False
+E410,173.17,4156,V,"mid impact, short decay",-19.5,13.65,1593,929,2473,2.56e-08,4.02,4.6,2166.0,-1.1,-3,centre,P2 L +3 ms; P1 R +45 ms,0.393,False,P1_knee_L,2.2,359,,False
+E411,173.72,4169,V,"mid impact, short decay",-25.3,15.93,1963,912,2719,1.91e-05,0.73,15.0,213.0,-1.2,49,centre,,,,P2_knee_R,7.7,454,,False
+E412,174.19,4180,V,"mid impact, short decay",-25.6,11.31,1709,665,1910,4.08e-08,3.21,3.3,1849.0,-1.4,0,centre,,,,P1_ankle_R,6.5,451,,False
+E413,175.33,4207,V,"dull impact, short decay",-29.3,12.34,1154,598,1512,6.82e-08,1.33,7.1,1022.0,5.1,-26,left,,,,P2_hip_L,5.0,377,,False
+E414,175.51,4212,V,"mid impact, longer decay",-29.4,15.28,1329,994,2098,0.000198,3.81,51.7,109.0,2.8,-3,centre,P1 L -32 ms; P2 L -32 ms,,,P1_knee_R,4.7,401,,False
+E415,175.65,4215,V,"mid impact, short decay",-33.8,8.68,1358,844,1875,1.17e-08,0.73,3.2,1886.0,4.7,-26,left,,,,P2_hip_R,3.4,395,,True
+E416,175.77,4218,V,"mid impact, short decay",-35.5,10.6,1260,1171,1828,0.00103,3.96,4.7,1352.0,5.0,0,left,,,,P2_knee_R,5.2,417,,True
+E417,176.33,4231,V,"mid impact, short decay",-32.6,15.38,1437,1042,1828,3.46e-06,2.25,11.8,791.0,6.7,0,left,P2 L +38 ms,,,P1_knee_R,5.0,383,,True
+E418,176.79,4242,V,"mid impact, short decay",-45.5,8.08,2427,2580,6152,0.000167,2.96,2.7,1655.0,-2.6,-13,centre,,,,P1_knee_L,6.0,395,,True
+E419,177.19,4252,V,"mid impact, short decay",-47.9,10.31,1437,1189,2004,5.31e-07,4.54,3.3,2072.0,5.6,0,left,,,,P1_hip_R,2.4,356,,True

@@ -1,0 +1,207 @@
+code,id,pas,batch,x0,y0,scale,w,h,target
+2533,m000,1,5,679.9,787.15,2.2988505747126435,719,1219,the player whose HEAD is further LEFT of the two players
+4120,m001,1,5,2640.325,706.45,1.4184397163120568,729,1220,the player whose HEAD is further RIGHT of the two players
+6973,m002,1,0,1383.12,765.37,1.876172607879925,720,1220,the player whose HEAD is further LEFT of the two players
+2794,m003,1,6,3000.52,674.27,1.3458950201884252,720,1220,the player whose HEAD is further RIGHT of the two players
+4366,m004,1,5,1577.34,734.34,1.4164305949008498,720,1219,the player whose HEAD is further LEFT of the two players
+9655,m005,1,4,2168.5,865.75,2.1052631578947367,720,1220,the player whose HEAD is further RIGHT of the two players
+2925,m006,1,6,1350.94,764.44,1.6778523489932886,720,1220,the player whose HEAD is further LEFT of the two players
+4902,m007,1,0,2059.58,773.33,1.6750418760469012,720,1220,the player whose HEAD is further RIGHT of the two players
+1548,m008,1,0,1159.26,661.76,1.1312217194570136,720,1220,the player whose HEAD is further LEFT of the two players
+7463,m009,1,0,1555.2,610.7,1.075268817204301,720,1219,the player whose HEAD is further RIGHT of the two players
+5130,m010,1,0,307.57499999999993,466.33000000000004,0.7158196134574087,764,1220,the player whose HEAD is further LEFT of the two players
+8893,m011,1,0,2181.925,536.7,0.8130081300813008,734,1220,the player whose HEAD is further RIGHT of the two players
+6267,m012,1,2,-77.45000000000005,645.71,1.1918951132300357,730,1219,the player whose HEAD is further LEFT of the two players
+6634,m013,1,1,1913.125,673.77,1.443001443001443,788,1220,the player whose HEAD is further RIGHT of the two players
+1142,m014,1,3,1835.16,682.91,1.615508885298869,720,1219,the player whose HEAD is further LEFT of the two players
+8729,m015,1,4,2200.425,618.98,1.278772378516624,844,1220,the player whose HEAD is further RIGHT of the two players
+4249,m016,1,1,1701.925,300.23,0.7107320540156361,795,1220,the player whose HEAD is further LEFT of the two players
+9333,m017,1,4,1571.35,276.74,0.6385696040868455,1205,1220,the player whose HEAD is further RIGHT of the two players
+5189,m018,1,4,1220.9499999999998,111.13,0.5824111822947,979,1219,the player whose HEAD is further LEFT of the two players
+5583,m019,1,4,2025.72,423.72,0.6906077348066298,720,1220,the player whose HEAD is further RIGHT of the two players
+9047,m020,1,2,1516.9,657.65,1.1299435028248588,719,1220,the player whose HEAD is further LEFT of the two players
+7540,m021,1,2,2364.66,659.41,1.3003901170351104,719,1219,the player whose HEAD is further RIGHT of the two players
+2514,m022,1,3,2200.08,753.83,1.545595054095827,720,1220,the player whose HEAD is further LEFT of the two players
+2390,m023,1,1,1814.125,538.24,0.8223684210526315,893,1220,the player whose HEAD is further RIGHT of the two players
+2023,m024,1,5,1748.225,482.76,0.778816199376947,1001,1220,the player whose HEAD is further LEFT of the two players
+7002,m025,1,6,1910.46,361.21000000000004,0.6715916722632639,719,1219,the player whose HEAD is further RIGHT of the two players
+6936,m026,1,6,1624.56,338.56,0.6648936170212766,719,1220,the player whose HEAD is further LEFT of the two players
+8532,m027,1,1,2266.14,495.14,0.8156606851549756,720,1220,the player whose HEAD is further RIGHT of the two players
+5040,m028,1,1,1958.66,646.91,1.221001221001221,720,1220,the player whose HEAD is further LEFT of the two players
+8425,m029,1,5,2338.9,639.03,1.2091898428053205,737,1220,the player whose HEAD is further RIGHT of the two players
+9625,m030,1,1,745.16,792.66,1.6835016835016836,720,1220,the player whose HEAD is further LEFT of the two players
+3732,m031,1,4,3234.6,698.86,1.4836795252225519,817,1220,the player whose HEAD is further RIGHT of the two players
+3213,m032,1,3,358.47499999999997,847.67,1.9880715705765408,1188,1220,the player whose HEAD is further LEFT of the two players
+2669,m033,1,1,2594.36,753.11,1.669449081803005,720,1220,the player whose HEAD is further RIGHT of the two players
+9371,m034,1,6,372.24,652.49,1.1890606420927468,720,1220,the player whose HEAD is further LEFT of the two players
+9143,m035,1,2,3365.5,688.1,1.4492753623188406,743,1220,the player whose HEAD is further RIGHT of the two players
+7589,m036,1,0,529.76,770.51,1.5174506828528074,720,1220,the player whose HEAD is further LEFT of the two players
+4904,m037,1,2,3185.86,694.36,1.6025641025641026,720,1220,the player whose HEAD is further RIGHT of the two players
+8205,m038,1,4,1020.6800000000001,667.93,1.3568521031207599,720,1220,the player whose HEAD is further LEFT of the two players
+5064,m039,1,0,2970.18,715.93,1.86219739292365,720,1220,the player whose HEAD is further RIGHT of the two players
+2932,m040,1,1,1133.28,640.53,1.4771048744460857,720,1220,the player whose HEAD is further LEFT of the two players
+4463,m041,1,5,2155.4,634.15,1.5748031496062993,720,1220,the player whose HEAD is further RIGHT of the two players
+1028,m042,1,5,1214.64,270.39,0.7401924500370096,719,1220,the player whose HEAD is further LEFT of the two players
+5425,m043,1,6,2310.775,505.82,0.9633911368015414,841,1220,the player whose HEAD is further RIGHT of the two players
+3173,m044,1,2,1493.9499999999998,102.74000000000001,0.5662514156285391,983,1220,the player whose HEAD is further LEFT of the two players
+2769,m045,1,1,866.72,118.22,0.5889281507656066,719,1220,the player whose HEAD is further RIGHT of the two players
+8260,m046,1,5,922.7249999999999,339.76,0.6738544474393531,775,1220,the player whose HEAD is further LEFT of the two players
+8738,m047,1,5,1581.3600000000001,396.36,0.702247191011236,720,1220,the player whose HEAD is further RIGHT of the two players
+4520,m048,1,1,1867.38,649.63,1.303780964797914,720,1220,the player whose HEAD is further LEFT of the two players
+1459,m049,1,5,2163.04,620.54,1.272264631043257,720,1220,the player whose HEAD is further RIGHT of the two players
+3635,m050,1,2,1584.9499999999998,464.57,0.8984725965858041,977,1220,the player whose HEAD is further LEFT of the two players
+1863,m051,1,1,1781.55,376.0,0.7142857142857143,784,1220,the player whose HEAD is further RIGHT of the two players
+2371,m052,1,6,1333.9,202.15,0.6116207951070336,720,1220,the player whose HEAD is further LEFT of the two players
+9584,m053,1,0,2281.0,597.0,1.25,720,1220,the player whose HEAD is further RIGHT of the two players
+9965,m054,1,1,1734.12,702.87,1.7152658662092624,720,1220,the player whose HEAD is further LEFT of the two players
+4909,m055,1,4,1968.16,727.41,1.757469244288225,720,1220,the player whose HEAD is further RIGHT of the two players
+6841,m056,1,6,1299.3,573.3,1.1494252873563218,719,1219,the player whose HEAD is further LEFT of the two players
+4655,m057,1,6,3192.3,622.0,1.25,749,1220,the player whose HEAD is further RIGHT of the two players
+1179,m058,1,3,600.04,695.54,1.4577259475218658,719,1219,the only figure
+9365,m059,1,2,591.275,737.35,1.3986013986013985,730,1219,the only figure
+9999,m060,1,1,287.375,680.78,1.2468827930174564,967,1220,the player whose HEAD is further LEFT of the two players
+3361,m061,1,2,2898.84,669.34,1.2406947890818858,719,1219,the player whose HEAD is further RIGHT of the two players
+9100,m062,1,5,898.575,714.88,1.2626262626262625,802,1220,the player whose HEAD is further LEFT of the two players
+1453,m063,1,2,2175.16,674.16,1.3440860215053763,719,1219,the player whose HEAD is further RIGHT of the two players
+2708,m064,1,5,705.1600000000001,528.91,0.8936550491510277,719,1220,the player whose HEAD is further LEFT of the two players
+7693,m065,1,4,1629.32,564.5699999999999,0.8244023083264633,720,1220,the player whose HEAD is further RIGHT of the two players
+5775,m066,1,2,1530.05,703.26,1.1990407673860912,767,1220,the player whose HEAD is further LEFT of the two players
+8952,m067,1,4,2482.425,691.35,1.2269938650306749,810,1220,the player whose HEAD is further RIGHT of the two players
+7489,m068,1,5,2253.14,741.89,1.663893510815308,720,1220,the player whose HEAD is further LEFT of the two players
+7761,m069,1,1,2372.9,717.9,1.639344262295082,720,1220,the player whose HEAD is further RIGHT of the two players
+8140,m070,1,2,1694.54,354.54,0.9208103130755064,720,1220,the player whose HEAD is further LEFT of the two players
+4866,m071,1,6,1508.3,568.84,1.0460251046025104,739,1219,the player whose HEAD is further RIGHT of the two players
+6730,m072,1,0,852.7,466.7,0.8849557522123894,720,1220,the player whose HEAD is further LEFT of the two players
+1605,m073,1,1,1509.625,303.98,0.6747638326585695,860,1220,the player whose HEAD is further RIGHT of the two players
+9583,m074,1,6,826.76,441.76,0.778816199376947,720,1220,the player whose HEAD is further LEFT of the two players
+1971,m075,1,6,1967.9,354.15,0.6968641114982579,720,1220,the player whose HEAD is further RIGHT of the two players
+6855,m076,1,1,904.0,396.5,0.7407407407407407,720,1220,the player whose HEAD is further LEFT of the two players
+1354,m077,1,0,1880.98,565.23,0.9930486593843099,720,1220,the player whose HEAD is further RIGHT of the two players
+8323,m078,1,5,980.625,477.33000000000004,0.835421888053467,930,1219,the player whose HEAD is further LEFT of the two players
+4758,m079,1,6,1723.16,602.41,1.0319917440660475,720,1220,the player whose HEAD is further RIGHT of the two players
+2883,m080,1,3,955.74,497.99,0.916590284142988,720,1220,the player whose HEAD is further LEFT of the two players
+7157,m081,1,2,1531.98,575.73,1.1668611435239207,720,1220,the player whose HEAD is further RIGHT of the two players
+2452,m082,1,1,1544.02,372.52,0.7309941520467836,720,1220,the player whose HEAD is further LEFT of the two players
+2243,m083,1,0,1866.04,390.78999999999996,0.7087172218284904,719,1220,the player whose HEAD is further RIGHT of the two players
+2130,m084,1,4,2031.6,304.05,0.6472491909385113,810,1219,the player whose HEAD is further LEFT of the two players
+6874,m085,1,4,1760.15,211.58,0.6165228113440198,983,1220,the player whose HEAD is further RIGHT of the two players
+6569,m086,1,0,1844.8,422.40999999999997,0.7880220646178093,748,1220,the player whose HEAD is further LEFT of the two players
+9521,m087,1,3,2202.575,359.21000000000004,0.6715916722632639,753,1219,the player whose HEAD is further RIGHT of the two players
+7783,m088,1,0,1798.9,574.52,0.9363295880149812,925,1220,the player whose HEAD is further LEFT of the two players
+3304,m089,1,2,1847.46,681.71,1.1918951132300357,719,1219,the player whose HEAD is further RIGHT of the two players
+9160,m090,1,5,1371.82,653.0699999999999,1.1587485515643106,720,1220,the player whose HEAD is further LEFT of the two players
+7333,m091,1,0,1207.88,690.13,1.0905125408942202,720,1220,the player whose HEAD is further RIGHT of the two players
+1240,m092,1,1,742.94,353.44,0.6684491978609626,719,1220,the player whose HEAD is further LEFT of the two players
+3643,m093,1,2,2198.475,-89.24000000000001,0.5307855626326964,776,1220,the player whose HEAD is further RIGHT of the two players
+5243,m094,1,2,1929.925,213.03,0.6146281499692686,953,1220,the player whose HEAD is further LEFT of the two players
+9029,m095,1,3,1917.775,80.05000000000001,0.5730659025787965,840,1220,the player whose HEAD is further RIGHT of the two players
+2631,m096,1,4,1801.04,283.28999999999996,0.6406149903907752,720,1220,the player whose HEAD is further LEFT of the two players
+5536,m097,1,6,2513.0,474.25,0.7547169811320755,720,1220,the player whose HEAD is further RIGHT of the two players
+4299,m098,1,4,1953.8,692.05,1.183431952662722,720,1220,the player whose HEAD is further LEFT of the two players
+8471,m099,1,3,2263.18,696.18,1.160092807424594,720,1219,the player whose HEAD is further RIGHT of the two players
+8142,m100,1,3,1979.175,543.69,0.8920606601248885,1010,1220,the player whose HEAD is further LEFT of the two players
+6250,m101,1,0,2173.0,611.49,1.0626992561105206,918,1219,the player whose HEAD is further RIGHT of the two players
+6674,m102,1,1,1190.075,653.35,0.9852216748768473,812,1220,the player whose HEAD is further LEFT of the two players
+9196,m103,1,2,3109.15,627.93,1.0672358591248665,896,1219,the player whose HEAD is further RIGHT of the two players
+2008,m104,1,2,660.0,676.0,1.4285714285714286,720,1220,the player whose HEAD is further LEFT of the two players
+1851,m105,1,2,2740.8,709.8,1.3888888888888888,719,1220,the player whose HEAD is further RIGHT of the two players
+2157,m106,1,6,1097.8,628.45,0.9950248756218906,891,1220,the player whose HEAD is further LEFT of the two players
+7013,m107,1,5,1939.94,634.44,1.1160714285714286,720,1220,the player whose HEAD is further RIGHT of the two players
+9391,m108,1,4,2086.48,519.73,0.7955449482895783,720,1220,the player whose HEAD is further LEFT of the two players
+7581,m109,1,3,2221.32,664.0699999999999,1.3106159895150722,720,1220,the player whose HEAD is further RIGHT of the two players
+9135,m110,1,0,130.62,60.120000000000005,0.5530973451327433,720,1219,the player whose HEAD is further LEFT of the two players
+9116,m111,1,6,1406.98,13.22999999999999,0.5534034311012729,720,1220,the player whose HEAD is further RIGHT of the two players
+6261,m112,1,5,1503.8200000000002,67.07,0.5672149744753261,719,1220,the player whose HEAD is further LEFT of the two players
+3250,m113,1,3,1767.96,120.46000000000001,0.5834305717619603,720,1220,the player whose HEAD is further RIGHT of the two players
+3116,m114,1,4,1329.85,306.90999999999997,0.6583278472679395,762,1220,the player whose HEAD is further LEFT of the two players
+7801,m115,1,3,2218.7200000000003,501.22,0.9107468123861566,719,1220,the player whose HEAD is further RIGHT of the two players
+5587,m116,1,3,1574.28,643.03,1.375515818431912,720,1220,the player whose HEAD is further LEFT of the two players
+8239,m117,1,6,2143.42,693.42,1.4749262536873156,719,1220,the player whose HEAD is further RIGHT of the two players
+5184,m118,1,3,831.78,397.78,0.7680491551459293,719,1220,the player whose HEAD is further LEFT of the two players
+8244,m119,1,0,2052.7200000000003,574.72,1.0548523206751055,719,1220,the player whose HEAD is further RIGHT of the two players
+4652,m120,1,0,1025.56,486.06,0.8665511265164645,720,1220,the player whose HEAD is further LEFT of the two players
+1269,m121,1,1,2263.62,565.12,0.9920634920634921,720,1220,the player whose HEAD is further RIGHT of the two players
+7874,m122,1,6,1527.04,716.79,1.4064697609001406,719,1220,the player whose HEAD is further LEFT of the two players
+4329,m123,1,4,2240.24,556.99,1.0090817356205852,720,1220,the player whose HEAD is further RIGHT of the two players
+4029,m124,1,3,1398.5749999999998,271.61,0.6455777921239509,759,1220,the player whose HEAD is further LEFT of the two players
+8913,m125,1,2,1811.6,628.1,0.9174311926605505,753,1220,the player whose HEAD is further RIGHT of the two players
+7168,m126,1,3,1119.175,527.39,0.9514747859181731,1077,1220,the player whose HEAD is further LEFT of the two players
+7213,m127,1,1,1488.22,554.97,0.9319664492078286,720,1220,the player whose HEAD is further RIGHT of the two players
+6176,m128,1,0,1161.9,347.47,0.7027406886858749,922,1220,the player whose HEAD is further LEFT of the two players
+7610,m129,1,3,2434.66,477.40999999999997,0.7880220646178093,720,1220,the player whose HEAD is further RIGHT of the two players
+8128,m130,1,4,443.46000000000004,557.21,0.9182736455463728,719,1220,the player whose HEAD is further LEFT of the two players
+9137,m131,1,5,3370.24,710.99,1.2642225031605563,720,1220,the player whose HEAD is further RIGHT of the two players
+1448,m132,1,2,79.94999999999999,723.4,1.5151515151515151,1239,1219,the only figure
+3725,m133,1,5,189.14999999999998,703.98,1.466275659824047,993,1220,the only figure
+6131,m134,1,0,783.95,752.08,1.4880952380952381,895,1220,the player whose HEAD is further LEFT of the two players
+3188,m135,1,5,2398.85,850.46,2.4154589371980677,971,1220,the player whose HEAD is further RIGHT of the two players
+6345,m136,1,3,1416.04,760.04,1.8656716417910448,720,1220,the player whose HEAD is further LEFT of the two players
+2778,m137,1,5,1867.48,769.48,1.8796992481203008,719,1220,the player whose HEAD is further RIGHT of the two players
+3809,m138,1,3,952.8499999999999,723.83,1.545595054095827,872,1220,the player whose HEAD is further LEFT of the two players
+6609,m139,1,0,1691.54,752.54,1.4577259475218658,719,1219,the player whose HEAD is further RIGHT of the two players
+7483,m140,1,6,1097.6,717.35,1.6260162601626016,720,1220,the player whose HEAD is further LEFT of the two players
+5072,m141,1,6,1766.06,517.81,1.0764262648008611,720,1219,the player whose HEAD is further RIGHT of the two players
+6468,m142,1,4,586.125,375.78,0.7680491551459293,751,1220,the player whose HEAD is further LEFT of the two players
+8636,m143,1,3,1530.54,590.54,1.0141987829614605,720,1220,the player whose HEAD is further RIGHT of the two players
+6471,m144,1,3,1259.475,718.67,1.658374792703151,723,1220,the player whose HEAD is further LEFT of the two players
+1785,m145,1,4,2067.625,546.63,1.1534025374855825,1035,1220,the player whose HEAD is further RIGHT of the two players
+6562,m146,1,3,938.9,438.48,0.8833922261484098,872,1220,the player whose HEAD is further LEFT of the two players
+7291,m147,1,3,1493.05,225.35,0.6191950464396285,830,1220,the player whose HEAD is further RIGHT of the two players
+6454,m148,1,1,1274.8400000000001,263.09000000000003,0.6325110689437066,720,1220,the player whose HEAD is further LEFT of the two players
+9458,m149,1,5,1499.42,675.42,1.2853470437017995,720,1220,the player whose HEAD is further RIGHT of the two players
+8218,m150,1,3,2171.225,749.49,1.8484288354898337,781,1220,the only figure
+5653,m151,1,0,456.1,609.1,0.9174311926605505,720,1220,the only figure
+1751,m152,1,6,568.52,470.52,0.7309941520467836,720,1220,the only figure
+6737,m153,1,0,447.94,491.19,0.7293946024799417,720,1220,the only figure
+3697,m154,1,1,1211.5,679.0,1.1111111111111112,720,1220,the player whose HEAD is further LEFT of the two players
+7730,m155,1,4,2207.8,674.84,1.0460251046025104,768,1219,the player whose HEAD is further RIGHT of the two players
+7297,m156,1,5,1701.15,506.27,0.8748906386701663,734,1220,the player whose HEAD is further LEFT of the two players
+3117,m157,1,3,2091.05,706.65,1.4598540145985401,776,1220,the player whose HEAD is further RIGHT of the two players
+7043,m158,1,0,-128.74,564.26,0.8818342151675485,720,1220,the player whose HEAD is further LEFT of the two players
+3215,m159,1,6,3117.475,744.75,1.7391304347826086,852,1220,the player whose HEAD is further RIGHT of the two players
+6078,g000,1,0,1329.9,4.150000000000006,0.5167958656330749,720,1219,the only figure
+2435,g001,1,4,1273.18,23.680000000000007,0.5230125523012552,719,1219,the only figure
+2494,g002,1,4,1207.52,-3.7299999999999898,0.514668039114771,720,1220,the only figure
+8165,g003,1,2,1173.3200000000002,-25.930000000000007,0.5094243504839532,720,1220,the only figure
+8802,g004,1,4,1178.7,-13.050000000000011,0.5115089514066496,720,1220,the only figure
+8796,g005,1,2,1178.6,-26.150000000000006,0.5089058524173028,720,1219,the only figure
+6145,g006,1,5,1116.26,-14.490000000000009,0.5104645227156712,720,1220,the only figure
+5467,g007,1,2,1001.64,-63.110000000000014,0.49975012493753124,720,1220,the only figure
+6114,g008,1,5,992.28,-36.47,0.5058168942842691,720,1220,the only figure
+1415,g009,1,6,943.76,-101.74000000000001,0.4916420845624385,720,1220,the only figure
+7521,w000,1,1,1973.62,703.87,1.7152658662092624,720,1220,the only figure
+9051,w001,1,6,1962.5,709.5,1.8181818181818181,720,1220,the only figure
+1995,w002,1,6,1929.28,704.03,1.8975332068311195,720,1219,the only figure
+8400,w003,1,4,1924.64,719.14,1.9011406844106464,720,1220,the only figure
+3940,w004,1,2,1866.28,710.03,1.8975332068311195,720,1219,the only figure
+3770,w005,1,1,1891.4,714.9,1.9607843137254901,720,1219,the only figure
+2190,m002,2,1,1373.1118949335291,750.4325918060861,1.6885553470919326,648,1188,the player whose HEAD is further LEFT of the two players
+3650,m007,2,2,2056.894543744198,717.0194294348571,1.5075376884422111,648,1188,the player whose HEAD is further RIGHT of the two players
+9977,m087,2,6,2276.3343510889777,342.6373267688707,0.6044325050369376,678,1188,the player whose HEAD is further RIGHT of the two players
+2479,m022,2,0,2227.016158592779,705.0834367957644,1.3910355486862442,648,1188,the player whose HEAD is further LEFT of the two players
+3717,m062,2,3,890.1885321742175,653.6726164723376,1.1363636363636365,722,1188,the player whose HEAD is further LEFT of the two players
+8435,m047,2,4,1527.9466688220996,258.6626068724007,0.6320224719101124,648,1188,the player whose HEAD is further RIGHT of the two players
+2108,m097,2,0,2513.442079358199,358.0652094287966,0.6792452830188679,648,1188,the player whose HEAD is further RIGHT of the two players
+8907,m142,2,6,543.9798291521302,357.61393359558224,0.6912442396313364,676,1188,the player whose HEAD is further LEFT of the two players
+3845,m012,2,5,-78.77203171161321,577.2227254135989,1.0727056019070322,657,1188,the player whose HEAD is further LEFT of the two players
+6085,m082,2,5,1567.2574717830084,272.0903152686513,0.6578947368421053,648,1188,the player whose HEAD is further LEFT of the two players
+1187,m077,2,5,1883.6925760450408,493.02335379373807,0.8937437934458788,648,1188,the player whose HEAD is further RIGHT of the two players
+3737,m037,2,1,3186.868458100683,671.180496062747,1.4423076923076923,648,1188,the player whose HEAD is further RIGHT of the two players
+4792,m127,2,2,1492.1051269347781,490.11832071274284,0.8387698042870456,647,1188,the player whose HEAD is further RIGHT of the two players
+3709,m072,2,2,885.5619592610699,452.3984317534623,0.7964601769911505,648,1188,the player whose HEAD is further LEFT of the two players
+3078,m122,2,2,1504.2432968482315,655.381550334562,1.2658227848101267,648,1188,the player whose HEAD is further LEFT of the two players
+6051,m117,2,3,2117.1943932450226,692.036658324396,1.3274336283185841,648,1188,the player whose HEAD is further RIGHT of the two players
+4628,m132,2,0,109.09502598849059,672.6240340318727,1.3636363636363635,1115,1188,the only figure
+6954,m027,2,0,2323.7506685211742,398.0184459893294,0.734094616639478,647,1188,the player whose HEAD is further RIGHT of the two players
+8651,m052,2,0,1334.9588286467592,119.97245472989071,0.5504587155963303,648,1188,the player whose HEAD is further LEFT of the two players
+3826,m032,2,5,379.3472819077636,799.4086016527073,1.7892644135188867,1070,1188,the player whose HEAD is further LEFT of the two players
+2005,m107,2,1,1923.3954329733206,598.5977329825291,1.0044642857142858,648,1188,the player whose HEAD is further RIGHT of the two players
+6247,m147,2,0,1423.0233122882794,102.05291808957253,0.5572755417956656,747,1188,the player whose HEAD is further RIGHT of the two players
+5152,m112,2,3,1497.6606869573966,46.06509383704487,0.5104934770277936,648,1188,the player whose HEAD is further LEFT of the two players
+7942,m057,2,5,3213.176761732623,608.3184375649394,1.125,674,1188,the player whose HEAD is further RIGHT of the two players
+1801,m067,2,5,2503.702186461139,667.5292432480574,1.1042944785276074,729,1188,the player whose HEAD is further RIGHT of the two players
+8124,m137,2,0,1886.0836858287912,752.5345599471918,1.6917293233082706,647,1188,the player whose HEAD is further RIGHT of the two players
+3939,m017,2,0,1608.2579670885098,167.37752913099675,0.5747126436781609,1084,1187,the player whose HEAD is further RIGHT of the two players
+5804,m042,2,2,1169.73826166362,237.49652468394703,0.6661732050333087,648,1188,the player whose HEAD is further LEFT of the two players
+1347,m092,2,6,692.9492594469918,341.39059538738735,0.6016042780748663,647,1188,the player whose HEAD is further LEFT of the two players
+8115,m102,2,0,1199.8842479916464,585.2875624564903,0.8866995073891626,731,1188,the player whose HEAD is further LEFT of the two players

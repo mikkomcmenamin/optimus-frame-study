@@ -1,0 +1,21 @@
+{
+ "label": "Tesla match 100-160 s",
+ "seconds": 60.0,
+ "impacts_per_s": 1.8833333333333333,
+ "centroid_hz": [
+  1302.9366973447186,
+  1568.0976620478996,
+  1840.783025817344
+ ],
+ "t20_ms": [
+  5.5,
+  9.916666666666668,
+  16.083333333333336
+ ],
+ "attack_ms": 2.8125,
+ "tonal_threshold_db": 9.328455924987793,
+ "steady_lines_per_min": 5.0,
+ "gliding_lines_per_min": 0.0,
+ "strongest_glides": [],
+ "persistent_lines": []
+}

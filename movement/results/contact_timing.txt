@@ -1,0 +1,2 @@
+best on exploration ('min', 0.6, 3, 1.5) hit within 1 frame 0.48, chance 0.28
+confirmation: hit within 1 frame 0.36, chance 0.32 | contacts found in the match 694

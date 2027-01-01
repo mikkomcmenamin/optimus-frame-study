@@ -1,0 +1,8 @@
+bouts {'full': 36, 'legs': 31, 'trunk': 30} player-seconds {'full': 143.9, 'legs': 142.1, 'trunk': 141.9} clusters {'full': 24, 'legs': 22, 'trunk': 22} camera ok: worst bout 0.974
+                 n     s  med    mx      H   Hmin    Hmax
+half    player                                           
+confirm 1        8  36.6  2.1  13.7  909.3  618.5  1407.8
+        2        8  30.9  2.5  12.1  909.8  532.9  1012.4
+explore 1        9  35.4  2.0   8.2  731.9  519.7  1061.6
+        2       11  41.0  3.2   8.2  666.7  509.4  1077.2
+{'confirm': 11, 'explore': 13}

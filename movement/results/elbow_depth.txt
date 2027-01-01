@@ -1,0 +1,17 @@
+DETECTABILITY: middle and 90 % range of |depth| in cm recovered for known depths
+  true 0 cm   row of teeth [0.1 0.5 1.8]   opening from above [0.1 0.6 2.2]
+  true 1 cm   row of teeth [0.2 1.2 2.7]   opening from above [0.1 1.  3.3]
+  true 2 cm   row of teeth [1.1 2.5 4.2]   opening from above [0.5 1.9 5.1]
+  true 3 cm   row of teeth [2.2 3.7 5.7]   opening from above [1.2 2.9 7.1]
+  true 5 cm   row of teeth [4.2 6.2 9.2]   opening from above [ 2.5  4.9 11.3]
+FOOTAGE
+  2559 to 2562, upper streak [0.1 0.6 1.8]   lower streak [0.7 2.1 3.7]
+  4224 to 4227, dot          [0.1 1.2 3.7]
+TEETH: peaks along the inner edge of the cup (positions in cm)
+  j2562 2556: at [1.32 2.88 4.18]  gaps [1.57 1.29]
+  j2562 2558: at [1.02 2.45 3.93]  gaps [1.43 1.48]
+  j2562 2559: at [1.07 2.45 4.15]  gaps [1.37 1.7 ]
+  j2562 2562: at [0.85 3.02 4.64]  gaps [2.17 1.62]
+  f2599 2603: at [0.69 1.98 2.99]  gaps [1.29 1.02]
+  f2599 2604: at [0.66 1.92 3.02]  gaps [1.26 1.1 ]
+  f2599 2605: at [0.44 1.65 2.66]  gaps [1.21 1.02]

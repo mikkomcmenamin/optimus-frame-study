@@ -1,0 +1,95 @@
+{
+ "threshold_db": 5.108170350366843,
+ "match": [
+  [
+   8.04,
+   8.06,
+   5.3
+  ],
+  [
+   8.56,
+   8.58,
+   5.2
+  ],
+  [
+   81.04,
+   81.06,
+   5.2
+  ],
+  [
+   81.6,
+   81.6,
+   5.3
+  ],
+  [
+   82.12,
+   83.28,
+   6.9
+  ]
+ ],
+ "match_per_min": 1.7142857142857142,
+ "power": [
+  {
+   "level_db": -6,
+   "detected": 0.07,
+   "n": 68
+  },
+  {
+   "level_db": -3,
+   "detected": 0.22,
+   "n": 68
+  },
+  {
+   "level_db": 0,
+   "detected": 0.4,
+   "n": 68
+  },
+  {
+   "level_db": 3,
+   "detected": 0.47,
+   "n": 68
+  },
+  {
+   "level_db": 6,
+   "detected": 0.53,
+   "n": 68
+  },
+  {
+   "level_db": 9,
+   "detected": 0.59,
+   "n": 68
+  },
+  {
+   "level_db": 15,
+   "detected": 0.68,
+   "n": 68
+  }
+ ],
+ "Children's football 1": {
+  "threshold_db": 5.108170350366843,
+  "per_min": 0.0,
+  "spans": []
+ },
+ "Children's football 2": {
+  "threshold_db": 5.108170350366843,
+  "per_min": 2.4,
+  "spans": [
+   [
+    10.72,
+    10.8,
+    5.5
+   ]
+  ]
+ },
+ "Team training": {
+  "threshold_db": 5.108170350366843,
+  "per_min": 6.2,
+  "spans": [
+   [
+    8.42,
+    8.5,
+    5.9
+   ]
+  ]
+ }
+}

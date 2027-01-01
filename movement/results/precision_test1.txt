@@ -1,0 +1,40 @@
+== net11
+running one player, 11 clusters: bias % leg 2.2 arm 4.8 | SD % leg 3.2 arm 3.7
+crouched one player, 11 clusters: bias % leg -0.2 arm 5.8 | SD % leg 3.1 arm 4.2
+upright one player, 11 clusters: bias % leg 2.7 arm 5.1 | SD % leg 2.9 arm 3.9
+player A versus B, same kind of movement: 95% half-width % leg 9.2 arm 12.0
+absolute ratio: random [6.  7.7], pose-mix [1.5 0.5], landmark definition [8.2 5.4] -> total 95% half-width [10.3  9.4] %
+thigh/shank if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.3
+upper arm/forearm if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.2
+== net13
+running one player, 13 clusters: bias % leg 2.2 arm 5.4 | SD % leg 2.9 arm 3.8
+crouched one player, 13 clusters: bias % leg -0.0 arm 5.3 | SD % leg 2.9 arm 3.9
+upright one player, 13 clusters: bias % leg 3.0 arm 4.7 | SD % leg 2.9 arm 4.0
+player A versus B, same kind of movement: 95% half-width % leg 7.6 arm 10.4
+absolute ratio: random [5.7 7.6], pose-mix [1.5 0.3], landmark definition [8.2 5.4] -> total 95% half-width [10.1  9.3] %
+thigh/shank if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.4
+upper arm/forearm if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.2
+== net24
+running one player, 24 clusters: bias % leg 2.0 arm 5.3 | SD % leg 2.0 arm 3.1
+crouched one player, 24 clusters: bias % leg -0.3 arm 5.3 | SD % leg 2.2 arm 2.9
+upright one player, 24 clusters: bias % leg 3.1 arm 5.0 | SD % leg 2.2 arm 2.5
+player A versus B, same kind of movement: 95% half-width % leg 5.6 arm 6.9
+absolute ratio: random [4.2 5.6], pose-mix [1.7 0.2], landmark definition [8.2 5.4] -> total 95% half-width [9.4 7.7] %
+thigh/shank if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.7
+upper arm/forearm if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.5
+== hand11
+running one player, 11 clusters: bias % leg 1.3 arm 10.6 | SD % leg 3.2 arm 5.4
+crouched one player, 11 clusters: bias % leg -2.6 arm 11.4 | SD % leg 3.9 arm 5.9
+upright one player, 11 clusters: bias % leg 2.0 arm 10.7 | SD % leg 2.3 arm 6.2
+player A versus B, same kind of movement: 95% half-width % leg 9.8 arm 15.6
+absolute ratio: random [ 6.1 11.4], pose-mix [2.3 0.4], landmark definition [8.2 5.4] -> total 95% half-width [10.5 12.6] %
+thigh/shank if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.3
+upper arm/forearm if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.1
+== hand24
+running one player, 24 clusters: bias % leg 1.3 arm 11.6 | SD % leg 2.4 arm 4.5
+crouched one player, 24 clusters: bias % leg -2.8 arm 12.1 | SD % leg 2.7 arm 3.5
+upright one player, 24 clusters: bias % leg 2.0 arm 11.6 | SD % leg 1.4 arm 4.2
+player A versus B, same kind of movement: 95% half-width % leg 6.2 arm 11.6
+absolute ratio: random [4.3 7.9], pose-mix [2.4 0.3], landmark definition [8.2 5.4] -> total 95% half-width [9.6 9.6] %
+thigh/shank if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.6
+upper arm/forearm if the players measure exactly equal, likelihood ratio same-build : two random adults = 1.2

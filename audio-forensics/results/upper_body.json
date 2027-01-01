@@ -1,0 +1,41 @@
+{
+ "coverage": {
+  "P1 elbow L": 0.78,
+  "P1 shoulder L": 0.89,
+  "P1 elbow R": 0.76,
+  "P1 shoulder R": 0.88,
+  "P1 trunk lean": 0.9,
+  "P1 shoulder-line turn": 0.9,
+  "P2 elbow L": 0.82,
+  "P2 shoulder L": 0.87,
+  "P2 elbow R": 0.72,
+  "P2 shoulder R": 0.88,
+  "P2 trunk lean": 0.89,
+  "P2 shoulder-line turn": 0.89
+ },
+ "order tracking": {
+  "D": {
+   "max_z": 3.248496478631659,
+   "null95": 3.7399258551369687,
+   "p": 0.34328358208955223,
+   "joint": "P1 elbow R",
+   "k_hz_per_rad_s": 2460.24132793597,
+   "excess_db": 0.2468288061827095
+  },
+  "V": {
+   "max_z": 3.531183638383627,
+   "null95": 3.934893236091203,
+   "p": 0.19900497512437812,
+   "joint": "P2 shoulder-line turn",
+   "k_hz_per_rad_s": 130.31956799621094,
+   "excess_db": 0.5185364902956501
+  }
+ },
+ "impacts per second: calm, medium, busy": [
+  1.859275053304904,
+  1.8382978723404255,
+  1.6886993603411513
+ ],
+ "busy / calm ratio": 0.908256880733945,
+ "p": 0.7704098633788737
+}

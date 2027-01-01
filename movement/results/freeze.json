@@ -1,0 +1,26 @@
+[
+ {
+  "file": "ANALYSIS_PLAN.md",
+  "stage": "plan, before any measurement",
+  "sha256": "a789e47a34b76b60de72e874d82d5786bf47c5f04eb4da0b11c5d33b4a5151d5",
+  "utc": "2027-01-01T13:51:52.213027+00:00"
+ },
+ {
+  "file": "ANALYSIS_PLAN.md",
+  "stage": "end of Stage 1: deviations appended, earlier text identical",
+  "sha256": "edce02a5392cc2f5f4290937968f6b65d3c0891ec496b503ad851d9871b655ec",
+  "utc": "2027-01-01T14:15:16.431547+00:00"
+ },
+ {
+  "file": "POSE_SEARCH_PLAN.md",
+  "stage": "pose search plan, before any screening",
+  "sha256": "ae7f7cf44c472f113d4328eed8242fa33c77666db017f42fb458da429d5bcf13",
+  "utc": "2027-01-01T14:22:21.064694+00:00"
+ },
+ {
+  "file": "ANALYSIS_PLAN.md",
+  "stage": "after pose search: deviation 14 added",
+  "sha256": "aa66d3185d18a27dc32b611a00ac890fe970d349d58fe1e504e7694726f40bf5",
+  "utc": "2027-01-01T14:29:13.434771+00:00"
+ }
+]

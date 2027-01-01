@@ -1,0 +1,25 @@
+drawn, impossible: caught 35 of 42 | drawn, normal: false alarms 6 of 42
+        sum  size
+type             
+F         2     5
+K        17    17
+N        10    10
+T         6    10
+normal    6    42
+             sum  size
+rater bad             
+2     False    1     7
+      True     5     5
+4     False    1     4
+      True     5     8
+5     False    0     2
+      True     4     4
+6     False    1    11
+      True     7     7
+7     False    1     9
+      True     7     9
+8     False    2     9
+      True     7     9
+filmed crops read 2884 | distinct 2134 | no figure 13 | reported 1
+     rater   cell  player   frame codes  sure                                                                                                                          why
+630      2  21-A1     1.0  2712.0     O  0.12  leg at picture left: shin goes out sideways from the knee while chest faces viewer; probably an inward-turned hip, doubtful

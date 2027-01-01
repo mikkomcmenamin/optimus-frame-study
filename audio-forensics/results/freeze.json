@@ -1,0 +1,122 @@
+[
+ {
+  "file": "ANALYSIS_PLAN.md",
+  "stage": "plan",
+  "sha256": "ba10333038d15e89a84aae7018aa86d5f82dbaa47a854bc4cd8e2c576791a941",
+  "utc": "2027-01-01T13:39:04.902327+00:00"
+ },
+ {
+  "file": "ANALYSIS_PLAN.md",
+  "stage": "before-validation",
+  "sha256": "e5cd7f842f419451aff56705453f53dc66b8acfbd317109ae7debd6b9848db80",
+  "utc": "2027-01-01T14:01:38.682327+00:00"
+ },
+ {
+  "file": "camera.py",
+  "stage": "before-validation",
+  "sha256": "be8a06dca00c543c7b022e0d23722cc664af4b6231a2ca4b176bc69998dc95c9",
+  "utc": "2027-01-01T14:01:38.682609+00:00"
+ },
+ {
+  "file": "common.py",
+  "stage": "before-validation",
+  "sha256": "415e371feb7b58222e3fa40c49858bbc8ebf741f3a6996f3a4647b6e103c5313",
+  "utc": "2027-01-01T14:01:38.682634+00:00"
+ },
+ {
+  "file": "contacts.py",
+  "stage": "before-validation",
+  "sha256": "2524ce6cc071f6354b5b0c2b843d490c2ed45943821ba0eb8833862ad6ae321d",
+  "utc": "2027-01-01T14:01:38.682757+00:00"
+ },
+ {
+  "file": "events.py",
+  "stage": "before-validation",
+  "sha256": "013a6f838bf57a124a73fbed1660866f9e92a01a63df338bfa1022d89af4f826",
+  "utc": "2027-01-01T14:01:38.682786+00:00"
+ },
+ {
+  "file": "glides.py",
+  "stage": "before-validation",
+  "sha256": "3fd98db820619b7ac381dc1e18bdc33dc9256c1ad4b7d4aa31292e3bbb4ef857",
+  "utc": "2027-01-01T14:01:38.682927+00:00"
+ },
+ {
+  "file": "ground.py",
+  "stage": "before-validation",
+  "sha256": "e3e2d7ecd292021ce3a88fad9d7ccc3bed2ec09a84eab09647401496d1ce7aa6",
+  "utc": "2027-01-01T14:01:38.683045+00:00"
+ },
+ {
+  "file": "make_ridge.py",
+  "stage": "before-validation",
+  "sha256": "35f75cebbfbb5ffc798e33c7f2ee5c045375dc67e9c6a2230c6f4ad13661ca66",
+  "utc": "2027-01-01T14:01:38.683164+00:00"
+ },
+ {
+  "file": "manip.py",
+  "stage": "before-validation",
+  "sha256": "9c21721d9117e6a3f3b4780723c3ace44055bd4a668d8a37f0afd554cc501e9b",
+  "utc": "2027-01-01T14:01:38.683311+00:00"
+ },
+ {
+  "file": "origin.py",
+  "stage": "before-validation",
+  "sha256": "cdeda52aa3c30a320b494625c0ad32853c61d712647edf82bccb3e94d9db04a7",
+  "utc": "2027-01-01T14:01:38.683449+00:00"
+ },
+ {
+  "file": "pose.py",
+  "stage": "before-validation",
+  "sha256": "89555d8602fbe04dc4b307afc1a4ae40fd5cda701977f2e1cca18ba84cc04a57",
+  "utc": "2027-01-01T14:01:38.683602+00:00"
+ },
+ {
+  "file": "ridge.py",
+  "stage": "before-validation",
+  "sha256": "c60b351d11416e06b513ca3eb358d0f2d6ba610591a139789039c5c994f898dc",
+  "utc": "2027-01-01T14:01:38.683702+00:00"
+ },
+ {
+  "file": "ringing.py",
+  "stage": "before-validation",
+  "sha256": "54dcdb4d26805047c585d50ded7f9ebca9aa9b90bc545fe1537fcb32f5641a37",
+  "utc": "2027-01-01T14:01:38.683848+00:00"
+ },
+ {
+  "file": "run_pose.sh",
+  "stage": "before-validation",
+  "sha256": "05873bf8dfb2de4ca7b1105de6a18a12748bf8edf178f0c94dead3cb52f96934",
+  "utc": "2027-01-01T14:01:38.683977+00:00"
+ },
+ {
+  "file": "sensitivity.py",
+  "stage": "before-validation",
+  "sha256": "4f617b9aecdd516971483b64cd1a01b11fff2425968247acfe9194a7d988cb1f",
+  "utc": "2027-01-01T14:01:38.684000+00:00"
+ },
+ {
+  "file": "tests.py",
+  "stage": "before-validation",
+  "sha256": "b7f0e6109f136c445a3d7fd692a28a05b0bc8d5abf4eca4fe8bbdf16883c4826",
+  "utc": "2027-01-01T14:01:38.684024+00:00"
+ },
+ {
+  "file": "tracks.py",
+  "stage": "before-validation",
+  "sha256": "212ad94ac4bf983dcd652153ea6717263895b4c00a2b14e24baca073ac018583",
+  "utc": "2027-01-01T14:01:38.684160+00:00"
+ },
+ {
+  "file": "originD.json",
+  "stage": "before-validation",
+  "sha256": "e2259f641732ac0c67f75f1a5afefe9277a43e63c39ce95c1606c992c176be83",
+  "utc": "2027-01-01T14:01:38.684274+00:00"
+ },
+ {
+  "file": "motion2.npz",
+  "stage": "before-validation",
+  "sha256": "70949a892c21e2e4d4b4c5987ea307b40740bd7a754a1f4417b22a9461521c67",
+  "utc": "2027-01-01T14:01:38.686268+00:00"
+ }
+]

@@ -1,0 +1,6 @@
+"""Adds the camera check to results/bouts.csv and prints totals."""
+import numpy as np, pandas as pd, glob
+from common import *
+c = np.concatenate([np.load(f)['check'] for f in sorted(glob.glob(str(R/'work/gnd[0-4].npz')))]); c = c[c[:, 1] >= 0]; res = {(int(a), int(b)): 100*e/h for a, b, h, _, _, e in c}; d = pd.read_csv(R/'results/bouts.csv')
+V = [np.array([res.get((f, r.player-1), np.nan) for f in range(r['first'], r['last']+1)]) for _, r in d.iterrows()]; d['cam_checked'] = [np.isfinite(v).mean() for v in V]; d['cam_ok'] = [(v[np.isfinite(v)] <= .5).mean() if np.isfinite(v).any() else np.nan for v in V]; d.to_csv(R/'results/bouts.csv', index=False, float_format='%.3f')
+print('bouts', d.groupby('set').size().to_dict(), 'player-seconds', d.groupby('set').seconds.sum().round(1).to_dict(), 'clusters', d.groupby('set').cluster.nunique().to_dict(), 'camera ok: worst bout', d.cam_ok.min().round(3)); print(d[d.set == 'full'].groupby(['half', 'player']).agg(n=('frames', 'size'), s=('seconds', 'sum'), med=('seconds', 'median'), mx=('seconds', 'max'), H=('H_median', 'median'), Hmin=('H_median', 'min'), Hmax=('H_median', 'max')).round(1)); print(d[d.set == 'full'].groupby('half').cluster.nunique().to_dict())

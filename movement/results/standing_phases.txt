@@ -1,0 +1,6 @@
+player 1 speed limit 0.15 H/s longest standing phases (s) [0.67 0.08 0.04 0.04 0.04] longest at frames (np.int64(2), np.int64(18))
+player 1 speed limit 0.30 H/s longest standing phases (s) [0.71 0.67 0.62 0.42 0.38] longest at frames (np.int64(2), np.int64(19))
+player 1 speed limit 0.50 H/s longest standing phases (s) [3.29 1.54 1.54 1.29 1.25] longest at frames (np.int64(175), np.int64(254))
+player 2 speed limit 0.15 H/s longest standing phases (s) [0.33 0.21 0.08 0.04 0.04] longest at frames (np.int64(862), np.int64(870))
+player 2 speed limit 0.30 H/s longest standing phases (s) [0.71 0.54 0.54 0.29 0.25] longest at frames (np.int64(2239), np.int64(2256))
+player 2 speed limit 0.50 H/s longest standing phases (s) [1.96 1.5  1.08 0.92 0.88] longest at frames (np.int64(2209), np.int64(2256))

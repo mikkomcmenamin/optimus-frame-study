@@ -1,0 +1,33 @@
+t,bodies_overlap_or_touch,ball_at_a_foot,note
+16.69,1,1,contest against the wall
+17.65,1,1,ball between the feet
+18.52,1,1,contest
+18.58,1,1,contest
+19.25,1,1,arms in contact
+20.19,1,1,legs crossed
+20.30,1,1,legs crossed
+21.73,1,0,running side by side
+21.91,1,0,running side by side
+27.97,1,1,contest in front of goal
+28.15,1,0,bodies locked together; ball hidden
+29.11,1,0,bodies together; ball hidden
+29.87,1,1,ball at right player's foot
+56.24,1,0,running; ball ahead
+57.47,1,1,ball at a foot
+59.32,1,0,running; arms close; ball ahead
+59.73,1,0,running; arms close; ball ahead
+78.75,1,1,contest at the boards
+79.44,1,0,legs in contact; ball hidden
+80.71,1,0,at the boards; ball has left
+92.76,0,0,only one player clearly visible at the boards
+100.20,1,1,contest
+100.27,1,1,contest
+106.87,1,0,bodies locked together; ball at frame edge
+108.15,0,1,ball at far player's foot
+112.25,1,1,ball struck
+119.58,1,1,ball struck
+124.53,1,0,bodies together; ball nearby
+124.65,1,0,bodies together; ball nearby
+125.04,1,1,ball struck
+126.85,1,1,ball at a foot
+141.17,1,0,running; ball ahead
